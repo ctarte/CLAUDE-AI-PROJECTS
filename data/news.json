@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-30T23:02:20.943Z",
+  "generatedAt": "2026-12-02T07:27:40.310Z",
   "isSample": false,
   "categories": {
     "world": {
       "label": "World",
       "articles": [
         {
-          "id": "a3d79ed29b8f7cbc",
-          "title": "Did Palestine just lose its staunchest supporter in Europe?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+          "id": "73316eb024d9d334",
+          "title": "Everyone can break the Middle East, but who can rebuild it?",
+          "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-11-30T22:22:05.000Z",
-          "summary": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
+          "publishedAt": "2026-12-02T07:07:44.000Z",
+          "summary": "The forces that broke the old regional order are also preventing a new one from emerging.",
           "image": null
         },
         {
-          "id": "49c9a727250cf3fc",
-          "title": "See how World Cup stadium was transformed into a new venue",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+          "id": "1677f1a9c400cfa9",
+          "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+          "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-11-30T22:21:39.000Z",
-          "summary": "Doha’s Al Janoub Stadium is set to make sporting history",
+          "publishedAt": "2026-12-02T06:51:07.000Z",
+          "summary": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
           "image": null
         },
         {
-          "id": "8a4c94fa0a9e496c",
-          "title": "Kim Jong Un to visit China, says state media",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-11-30T22:11:04.000Z",
-          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-        },
-        {
-          "id": "07affb46835674ac",
-          "title": "US warns of ‘significant deterioration in China’s investment climate’",
-          "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+          "id": "3a7743b1ff6f5e2d",
+          "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
+          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-11-30T22:10:16.000Z",
-          "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
+          "publishedAt": "2026-12-02T06:28:31.000Z",
+          "summary": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
           "image": null
         },
         {
-          "id": "a7d1589250046e60",
-          "title": "Estonia's border shutdown with Russia poses dilemma for families",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-11-30T22:03:24.000Z",
-          "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+          "id": "a9decf535ad96c1f",
+          "title": "India’s delimitation bill is a blueprint for permanent BJP rule",
+          "url": "https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "sourceUrl": "https://aljazeera.com",
+          "publishedAt": "2026-12-02T06:27:30.000Z",
+          "summary": "After purging millions from electoral rolls, the Indian state is now set to redraw the map of political representation.",
+          "image": null
+        },
+        {
+          "id": "260c6fb6a56266b1",
+          "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "sourceUrl": "https://aljazeera.com",
+          "publishedAt": "2026-12-02T06:22:45.000Z",
+          "summary": "Kim Jong Un, who is on his first state visit to Beijing, says his primary strategic task is developing ties with China.",
+          "image": null
         }
       ]
     },
@@ -61,54 +61,54 @@
       "label": "Crypto",
       "articles": [
         {
+          "id": "1347d54bbc8e2515",
+          "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+          "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "sourceUrl": "https://coindesk.com",
+          "publishedAt": "2026-12-02T07:13:47.000Z",
+          "summary": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/4e50c9195dba15e6ee82b37a243ee05c82ea6b97-6960x4640.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "id": "71fba814aea64646",
+          "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+          "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "sourceUrl": "https://coindesk.com",
+          "publishedAt": "2026-12-02T07:03:17.000Z",
+          "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
           "id": "043a2bf5f6f78168",
           "title": "Here’s what happened in crypto today",
           "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source": "Cointelegraph.com News",
           "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-11-30T22:54:35.000Z",
+          "publishedAt": "2026-12-02T06:00:00.000Z",
           "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
         },
         {
-          "id": "6db7bc23fab39c03",
-          "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-          "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-11-30T22:46:03.000Z",
-          "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive…",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-12-gID_7.png"
+          "id": "8aaf4f45b27360fa",
+          "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+          "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "sourceUrl": "https://coindesk.com",
+          "publishedAt": "2026-12-02T05:16:57.000Z",
+          "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
         },
         {
-          "id": "b0de5bbe674a478c",
-          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-          "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "id": "a4973aba0a639dcb",
+          "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+          "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source": "Cointelegraph.com News",
           "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-11-30T22:42:35.000Z",
-          "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
-        },
-        {
-          "id": "fb576b1a7c2adaf5",
-          "title": "Mercado Bitcoin restores more trading services after $49M hack",
-          "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph.com News",
-          "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-11-30T22:37:43.000Z",
-          "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
-        },
-        {
-          "id": "75c1e8cba5530577",
-          "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-          "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-11-30T22:19:34.000Z",
-          "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg"
+          "publishedAt": "2026-12-02T04:57:34.000Z",
+          "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
         }
       ]
     },
@@ -116,53 +116,53 @@
       "label": "Economy",
       "articles": [
         {
-          "id": "7bb6537c79807774",
-          "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "id": "5e353cb19790aa4a",
+          "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
           "source": "Economy",
           "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-11-30T11:06:32.000Z",
-          "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+          "publishedAt": "2026-12-02T01:15:17.000Z",
+          "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
           "image": null
         },
         {
-          "id": "6a8f5f437645e51b",
-          "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+          "id": "960bb592f6ee6400",
+          "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+          "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
           "source": "Economy",
           "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-11-30T06:43:14.000Z",
-          "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+          "publishedAt": "2026-12-01T19:57:38.000Z",
+          "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
           "image": null
         },
         {
-          "id": "89a758bd0c0fb838",
-          "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-          "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+          "id": "3fa66f0b8c9953a2",
+          "title": "Job openings rose in October to highest level in more than two years",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
           "source": "Economy",
           "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-11-28T06:00:01.000Z",
-          "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+          "publishedAt": "2026-12-01T17:01:17.000Z",
+          "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
           "image": null
         },
         {
-          "id": "35460b7c3efec4a0",
-          "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-          "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+          "id": "c41db6b5722fed0b",
+          "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
           "source": "Economy",
           "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-11-27T21:45:41.000Z",
-          "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
+          "publishedAt": "2026-12-01T11:23:18.000Z",
+          "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
           "image": null
         },
         {
-          "id": "2efc868044975ae9",
-          "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-          "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+          "id": "ef792c179ca8280a",
+          "title": "South Korea exports more than double in November as chip shipments surge 265%",
+          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
           "source": "Economy",
           "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-11-27T08:47:36.000Z",
-          "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
+          "publishedAt": "2026-12-01T08:27:32.000Z",
+          "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
           "image": null
         }
       ]
@@ -171,54 +171,54 @@
       "label": "Politics",
       "articles": [
         {
-          "id": "7ebd4e3c9eb43774",
-          "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
-          "url": "https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/",
+          "id": "722c52524c5de782",
+          "title": "Lutnick reverses decision to pull out of Senate hearing",
+          "url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-11-30T22:47:13.000Z",
-          "summary": "The AI safety advocacy group Americans for Responsible Innovation (ARI) are calling on lawmakers to press Nvidia CEO Jensen Huang on the company's knowledge of suspected smuggling of its advanced AI…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/ChipLegislation_Shapero-Kochi_AdobeStock.jpeg?w=900"
+          "publishedAt": "2026-12-02T04:09:49.000Z",
+          "summary": "Commerce Secretary Howard Lutnick will testify at a Senate Banking Committee hearing after all, reversing a prior decision to back out of testimony. A White House official told The Hill on Tuesday…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26322443637008-e1795443155276.jpg?w=900"
         },
         {
-          "id": "e4bad8cf4a4dd5de",
-          "title": "House report slams CIA for secrecy over JFK assassination",
-          "url": "https://thehill.com/homenews/house/6249771-house-oversight-jfk-report/",
+          "id": "2f339078050bc7ae",
+          "title": "House lawmakers leave marathon Huang briefing with more questions",
+          "url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-11-30T22:38:45.000Z",
-          "summary": "A new House Oversight report slammed the CIA for secrecy over the 1963 assassination of former President John F. Kennedy following President Trump ordering the release of classified documents.…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/06/Top-Luna_111924_AP_Ben-Curtis.jpg?w=900"
+          "publishedAt": "2026-12-02T03:56:28.000Z",
+          "summary": "After 12 hours of questioning Nvidia CEO Jensen Huang, key House members were left unsatisfied with the embattled executive’s answers about his relationship with a suspected Chinese spy and his…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26336080033678-e1796183519571.jpg?w=900"
         },
         {
-          "id": "40ea9576a8759e9c",
-          "title": "Van Hollen memo lays out reforms he would make as Senate majority leader",
-          "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/",
+          "id": "335a5bc01514a3d4",
+          "title": "Ayanna Pressley hospitalized with 'debilitating head pain",
+          "url": "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-11-30T22:38:33.000Z",
-          "summary": "Sen. Chris Van Hollen (D-Md.), who is challenging Sen. Chuck Schumer (D-N.Y.) to become the next Senate majority, on Monday circulated a memo outlining the changes he would make if elected to lead…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26317641481467-e1794829562632.jpg?w=900"
+          "publishedAt": "2026-12-02T03:25:40.000Z",
+          "summary": "Rep. Ayanna Pressley (D-Mass.) suffered a medical emergency while at the Capitol Building for votes late Tuesday evening that required her to be transported to a local hospital, the congresswoman's…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2025/07/pressleyayanna_062425gn01_w.jpg?w=900"
         },
         {
-          "id": "fcb43d2341082120",
-          "title": "John Wayne Airport faces vote to remove actor's name",
-          "url": "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
+          "id": "f6d8f7c49ff40319",
+          "title": "Jake Paul attacks boxing reform bill: 'Goes against everything that these fighters are working for'",
+          "url": "https://thehill.com/policy/sports-gaming/6253053-jake-paul-opposes-boxing-bill/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-11-30T22:22:52.000Z",
-          "summary": "Local leaders have debated removing Wayne's name, citing comments he made in a 1971 Playboy interview.",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/john-wayne-statue-at-john-wayne-airport-e1796073187325.jpg?w=900"
+          "publishedAt": "2026-12-02T03:04:16.000Z",
+          "summary": "Influencer and fighter Jake Paul on Tuesday pushed back against a bill altering the current boxing system that has passed both houses of Congress. “At surface and face value, this looks good, and…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/03/69879790199ae9.92065364-e1796179862642.jpeg?w=900"
         },
         {
-          "id": "c231be4f18dce4b4",
-          "title": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
-          "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+          "id": "680665ddf8f02ec2",
+          "title": "Vance: GOP can't ignore 'wealth inequality'",
+          "url": "https://thehill.com/homenews/administration/6252925-vance-urges-gop-address-wealth-inequality/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-11-30T22:21:57.000Z",
-          "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday accused House Republicans of obstructing the investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy. Jeffries said…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26334762147598-e1796076911673.jpg?w=900"
+          "publishedAt": "2026-12-02T01:45:12.000Z",
+          "summary": "Vice President Vance urged Republicans on Tuesday to take wealth inequality more seriously, arguing the party’s ability to win back voters after a bruising midterm election hinges on its willingness…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335665041882-e1796175659112.jpg?w=900"
         }
       ]
     },
@@ -226,53 +226,53 @@
       "label": "AI",
       "articles": [
         {
-          "id": "2ba6e89eb1d1bac7",
-          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "id": "1d4e632921761144",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-11-30T21:17:40.000Z",
-          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "publishedAt": "2026-12-01T23:45:58.000Z",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
           "image": null
         },
         {
-          "id": "3eadcaf1eff861a8",
-          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "id": "58ae115bcd693513",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-11-30T20:09:28.000Z",
-          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "publishedAt": "2026-12-01T23:25:16.000Z",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
           "image": null
         },
         {
-          "id": "dc902ab0ee5aa6a8",
-          "title": "AI has helped crack the No. 1 problem in math. What now?",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "source": "MIT Technology Review",
-          "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-11-30T18:19:07.000Z",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week,…",
+          "id": "4bf7fccf283ba4cb",
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-01T21:31:12.000Z",
+          "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
           "image": null
         },
         {
-          "id": "f9dae32f42f34ef2",
-          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "id": "a5f58c414f4a31fa",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-11-30T17:00:00.000Z",
-          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "publishedAt": "2026-12-01T21:21:29.000Z",
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
           "image": null
         },
         {
-          "id": "92f5c5934749bd98",
-          "title": "Google backtracks on controversial AI training policy",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "id": "086ac6cd27a820f7",
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-11-30T16:44:41.000Z",
-          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+          "publishedAt": "2026-12-01T20:50:04.000Z",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
           "image": null
         }
       ]
@@ -281,54 +281,54 @@
       "label": "Trends",
       "articles": [
         {
-          "id": "29debbf12493cf29",
-          "title": "Why Roblox fans are suddenly shaving their heads, both online and in real life",
-          "url": "https://www.fastcompany.com/91649963/why-roblox-fans-are-suddenly-shaving-their-heads-both-online-and-in-real-life",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-11-30T21:25:49.000Z",
-          "summary": "The Roblox community is honoring one of its most popular members by cutting off their avatars’ hair, as well as their own. Popular Roblox player and content creator Isabella Rose Gonzalez, known…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-91649963-roblox-ibella-bald.jpg"
+          "id": "04edaf7cbf100eaf",
+          "title": "Gamified Rehabilitation Systems - Takeda, MindMaze and Sakai Medical Launch MindMotion GO in Japan (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/gamified-rehabilitation-systems",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-02T01:51:00.000Z",
+          "summary": "(TrendHunter.com) Takeda, MindMaze, and Sakai Medical are expanding access to gamified rehabilitation systems through the Japanese launch of MindMotion GO. Available to medical institutions in Tokyo…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/658/658255/658255_1_468.jpeg"
         },
         {
-          "id": "8a1a96e78594d495",
-          "title": "This CEO asks his direct reports to override their phones’ Do Not Disturb settings",
-          "url": "https://www.fastcompany.com/91649881/this-ceo-asks-his-direct-reports-to-override-their-phones-do-not-disturb-settings",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-11-30T21:00:00.000Z",
-          "summary": "For Lands’ End CEO Charlie Cole, being reachable at all hours is a matter of mutual trust. In a recent interview with Fortune, Cole said he asks his direct reports to enable the emergency bypass…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91649881-ceo-dnd-settings.jpg"
+          "id": "0a3b82b4bb8b2c2d",
+          "title": "AI-Powered Running Analysis Tools - SOLE Fitness Integrates Ochy's Technology Into Its App (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/ai-powered-running-analysis-tools",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-02T01:36:00.000Z",
+          "summary": "(TrendHunter.com) SOLE Fitness is bringing AI-powered running analysis to its treadmills by integrating Ochy's technology into the SOLE+ companion app. Unlike conventional treadmill tracking, which…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/658/658253/658253_1_468.jpeg"
         },
         {
-          "id": "caa1d9a467ffd24b",
-          "title": "How moneymaxxing can help get your finances on track",
-          "url": "https://www.fastcompany.com/91650121/moneymaxxing-finances-social-media-trend",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-11-30T20:15:00.000Z",
-          "summary": "Social media trends can often be bad for your budget. But a new one called moneymaxxing is inspiring people to focus on their finances, learn how they’re spending their money and improve their…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91650121-moneymaxxing-finances-social-media-trend.jpg"
+          "id": "a3e78008ceaf75af",
+          "title": "Surprise Electrolyte Drops - Ugly Face Releases Mystery Juice as a Limited Hydrate Flavor (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/surprise-electrolyte-drops",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-02T01:21:00.000Z",
+          "summary": "(TrendHunter.com) Ugly Face turned its Hydrate formula into a mystery drop with Mystery Juice, a limited flavor that keeps the same hydration formula in a new taste, the company says. The New Zealand…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/658/658242/658242_1_468.jpeg"
         },
         {
-          "id": "52c9ef5929dd521d",
-          "title": "Ozempic is changing what people eat. Now it’s upending another multibillion-dollar industry",
-          "url": "https://www.fastcompany.com/91649862/ozempic-is-changing-what-people-eat-now-its-upending-another-multibillion-dollar-industry",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-11-30T20:02:44.000Z",
-          "summary": "People losing weight on GLP-1 medications are gaining a new appreciation for fashion. Within the first 18 months of going on Ozempic or one of the other weight-loss medications, 58% of patients are…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91649862-ozempic-changing-fashion.jpg"
+          "id": "3f46b3db19c0451e",
+          "title": "Fresh Pasta Sauce Starters - Pastacraft Turns Fresh Ingredients into Sauces in Minutes (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/fresh-pasta-sauce-starters",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-02T01:06:00.000Z",
+          "summary": "(TrendHunter.com) Pastacraft turns a fresh-cooking idea into a quicker weeknight option by giving home cooks the ingredients to make sauce in minutes instead of starting with a finished jarred sauce.…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/658/658223/658223_1_468.jpeg"
         },
         {
-          "id": "7886578112db3812",
-          "title": "Peek inside the late Milton Glaser’s $3.9 million NYC apartment",
-          "url": "https://www.fastcompany.com/91649869/milton-glaser-nyc-apartment-for-sale",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-11-30T20:00:00.000Z",
-          "summary": "The New York City loft that the late designer Milton Glaser once called home with his wife, artist Shirley Glaser, is on the market for $3.995 million. The 2,008-square-foot condo in Manhattan’s…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91649869-milton-glaser-loft.jpg"
+          "id": "6e4cfb5c3691af02",
+          "title": "Miniature Cupholder Seats - Starbucks Turns Bearista Cupholder into a Tiny Car Seat (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/miniature-cupholder-seats",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-02T00:51:00.000Z",
+          "summary": "(TrendHunter.com) Starbucks is adding a tiny car seat for Bearista Cup buyers, turning the collectible tumbler into something that can ride along more neatly in the car. The $14.95 Bearista Cupholder…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/658/658221/658221_1_468.jpeg"
         }
       ]
     },
@@ -336,60 +336,100 @@
       "label": "Stock Market",
       "articles": [
         {
-          "id": "8721ab1b4cbe0772",
-          "title": "VinFast stock rises on $370M deal to buy Mexico plant",
-          "url": "https://www.investing.com/news/stock-market-news/vinfast-stock-rises-on-370m-deal-to-buy-mexico-plant-5057071",
+          "id": "a82c542a3f34330a",
+          "title": "Target stock rating downgraded to Sell by Roth/MKM on FY’27 earnings risks",
+          "url": "https://www.investing.com/news/analyst-ratings/target-stock-rating-downgraded-to-sell-by-rothmkm-on-fy27-earnings-risks-93CH-5060498",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-11-30T22:53:27.000Z",
+          "publishedAt": "2026-12-02T07:23:18.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/news/moved_LYNXMPEJ7R0D1_L.jpg"
+          "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
         },
         {
-          "id": "2bced9e016fc4a52",
-          "title": "Earnings call transcript: Cybeats posts higher Q3 2026 revenue, narrows loss",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-cybeats-posts-higher-q3-2026-revenue-narrows-loss-93CH-5057070",
+          "id": "9114d6eb7a615df7",
+          "title": "Roth/MKM initiates Lycos Energy stock with Buy on growth outlook",
+          "url": "https://www.investing.com/news/analyst-ratings/rothmkm-initiates-lycos-energy-stock-with-buy-on-growth-outlook-93CH-5060497",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-11-30T22:52:19.000Z",
+          "publishedAt": "2026-12-02T07:22:56.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg"
+          "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
         },
         {
-          "id": "f284575ead024fab",
-          "title": "BriaCell Therapeutics files BriaPro subsidiary’s annual financials and MD&A",
-          "url": "https://www.investing.com/news/sec-filings/briacell-therapeutics-files-briapro-subsidiarys-annual-financials-and-mda-93CH-5057068",
+          "id": "70787a9afd511a7d",
+          "title": "Kering aims to double jewellery business by 2030",
+          "url": "https://www.investing.com/news/stock-market-news/kering-aims-to-double-jewellery-business-by-2030-5060493",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-11-30T22:50:30.000Z",
+          "publishedAt": "2026-12-02T07:18:24.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
+          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB10I9_L.jpg"
         },
         {
-          "id": "d88cf0024afab38b",
-          "title": "Bombardier Montreal-area workers to vote Thursday on new company offer",
-          "url": "https://www.investing.com/news/stock-market-news/bombardier-montrealarea-workers-to-vote-thursday-on-new-company-offer-5057066",
+          "id": "f42e1a5ab99f39e6",
+          "title": "Kering aims to double jewelry business by 2030, targets double-digit margin",
+          "url": "https://www.investing.com/news/earnings/kering-aims-to-double-jewelry-business-by-2030-targets-doubledigit-margin-5060491",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-11-30T22:49:30.000Z",
+          "publishedAt": "2026-12-02T07:17:47.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1WE_L.jpg"
+          "image": "https://content-media.investing.com/news/LYNXNPEC5M0BZ_M.jpg"
         },
         {
-          "id": "849fd8e1a83c5b2a",
-          "title": "Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say",
-          "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
+          "id": "3263f8c8fa8f67f6",
+          "title": "SES SA stock gets Buy rating, EUR8 price target from UBS on defence upside",
+          "url": "https://www.investing.com/news/analyst-ratings/ses-sa-stock-gets-buy-rating-eur8-price-target-from-ubs-on-defence-upside-93CH-5060490",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-11-30T22:48:59.000Z",
+          "publishedAt": "2026-12-02T07:17:04.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT1EM_L.jpg"
+          "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
         }
       ]
     },
     "marketing": {
       "label": "Marketing",
       "articles": [
+        {
+          "id": "c33f0ca10074561c",
+          "title": "Are employees retailers’ best brand ambassadors?",
+          "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
+          "source": "Marketing Dive",
+          "sourceUrl": "https://marketingdive.com",
+          "publishedAt": "2026-12-01T17:35:00.000Z",
+          "summary": "Companies like Gap Inc. are leveraging their own staff to connect with customers on social media.",
+          "image": "https://imgproxy.divecdn.com/7ElzYPW7pFFgPa2vAxoyYzi0m8zxB6gU76p3rXTKOEg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMDctMjdfMTE1NDA5LnBuZw==.webp"
+        },
+        {
+          "id": "06c736efd0dd8a78",
+          "title": "Skims hires familiar face for first CMO as brand scales globally",
+          "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
+          "source": "Marketing Dive",
+          "sourceUrl": "https://marketingdive.com",
+          "publishedAt": "2026-12-01T14:52:00.000Z",
+          "summary": "Most recently CMO at J. Crew, Julia Collier previously served as senior vice president of marketing for the clothing brand co-founded by Kim Kardashian.",
+          "image": "https://imgproxy.divecdn.com/EHofzFM42RrBJYHia9DZvE7nrPokFFVn-eXDWV7k7wA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9za2ltcy05LmpwZw==.webp"
+        },
+        {
+          "id": "3b1e521af6feaba7",
+          "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+          "url": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/",
+          "source": "Marketing Dive",
+          "sourceUrl": "https://marketingdive.com",
+          "publishedAt": "2026-12-01T14:27:00.000Z",
+          "summary": "Ryan Reynolds stars in a humorous spot for the fitness brand, which is under new ownership.",
+          "image": "https://imgproxy.divecdn.com/gRLLgAMx_vWKavb5SoHNblNGoUQ9oNVpznhBi2xijhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hZTM3NjQ0ZC03ZjdmLTRkZjQtOTE1Yi0xNzU2NWM2NGY2MmQucG5n.webp"
+        },
+        {
+          "id": "86f70e09afb725b2",
+          "title": "The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking",
+          "url": "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers",
+          "source": "Marketing",
+          "sourceUrl": "https://blog.hubspot.com",
+          "publishedAt": "2026-12-01T13:30:02.000Z",
+          "summary": "That generative AI hallucinates is both a common criticism among AI skeptics and a constant concern for me as a writer and pedant. But equally vexing is my own propensity for making mistakes. I get…",
+          "image": "https://no-cache.hubspot.com/cta/default/53/475547db-03b5-4722-b941-be5dca650abf.png"
+        },
         {
           "id": "f2486b9cde3d7f88",
           "title": "Why Chime took its marketing in-house — and what it has learned so far",
@@ -399,46 +439,6 @@
           "publishedAt": "2026-11-30T15:00:00.000Z",
           "summary": "Chief Growth and Marketing Officer Vineet Mehra shares early results from the fintech company’s in-housing push, plus broader forecasts for the industry.",
           "image": "https://imgproxy.divecdn.com/tp64p4fbMIyp_OIeGwAkY0tAiFXaKkqIoDSLBpMpic8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaGltZV9UVkNfc3RpbGxfbm9fbG9nby53ZWJw.webp"
-        },
-        {
-          "id": "f4e3896490169591",
-          "title": "AEO content strategy: How we brief writers differently",
-          "url": "https://blog.hubspot.com/marketing/aeo-content-strategy",
-          "source": "Marketing",
-          "sourceUrl": "https://blog.hubspot.com",
-          "publishedAt": "2026-11-30T14:30:02.000Z",
-          "summary": "An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include…",
-          "image": "https://no-cache.hubspot.com/cta/default/53/07e52e2e-2c66-4776-81a2-d2fc00199367.png"
-        },
-        {
-          "id": "753b684573ef0470",
-          "title": "KFC sends the Colonel to Arrakis with multichannel ‘Dune’ collaboration",
-          "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
-          "source": "Marketing Dive",
-          "sourceUrl": "https://marketingdive.com",
-          "publishedAt": "2026-11-30T14:00:00.000Z",
-          "summary": "The partnership revolves around a new 12th Spice — in addition to the brand’s iconic 11 herbs and spices — that riffs on the film franchise’s central resource.",
-          "image": "https://imgproxy.divecdn.com/Yb4Jt4ajhpUVHKZJAeDNXYau3lOUW5WFWrE9TfTlmHM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdW5lX19QYXJ0X1RocmVlX3hfS0ZDXzEydGhfU3BpY2VfTWVhbF9QYWNrYWdpbmcuanBlZw==.webp"
-        },
-        {
-          "id": "f4c695777f4a7c48",
-          "title": "How Danone’s new CMO will integrate media with recommendation-led model",
-          "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
-          "source": "Marketing Dive",
-          "sourceUrl": "https://marketingdive.com",
-          "publishedAt": "2026-11-30T14:00:00.000Z",
-          "summary": "Company veteran Patricia Oliva, appointed to the role in November, explains how the food giant is adapting marketing for the age of creators and LLMs.",
-          "image": "https://imgproxy.divecdn.com/Qn0pmQu0TObpbtAs9rRy_pag_3rRmGr0mGOxXsuWcsk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm9kdWN0aW9uX3NpdGVfRGFub25lX1JvdHNlbGFhcl8tX091dHNpZGVfMi5qcGc=.webp"
-        },
-        {
-          "id": "05e6040ac00aea1f",
-          "title": "Less than half of programmatic ad spend reaches quality media: report",
-          "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
-          "source": "Marketing Dive",
-          "sourceUrl": "https://marketingdive.com",
-          "publishedAt": "2026-11-30T14:00:00.000Z",
-          "summary": "Nearly a quarter of programmatic CTV spending went to non-measurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
-          "image": "https://imgproxy.divecdn.com/5l9-zJ_wFpTj_wfV2Raz6_xrgJajMGsAiNFpXqeweFk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UVmNvdWNoLmpwZw==.webp"
         }
       ]
     },
@@ -446,54 +446,54 @@
       "label": "Technology",
       "articles": [
         {
-          "id": "45b85183f4d8c2aa",
-          "title": "Nine European gadgets worth gifting this holiday season",
-          "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+          "id": "c8b0cc0924660a09",
+          "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+          "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-11-30T22:40:40.000Z",
-          "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+          "publishedAt": "2026-12-02T07:00:00.000Z",
+          "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
           "image": null
         },
         {
-          "id": "5088db579484b243",
-          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-11-30T22:19:21.000Z",
-          "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+          "id": "1d4e632921761144",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-01T23:45:58.000Z",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "image": null
         },
         {
-          "id": "ad98d0887e322fbe",
-          "title": "China’s new export rules may block US access to robotics hardware",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-11-30T22:07:30.000Z",
-          "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg"
+          "id": "58ae115bcd693513",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-01T23:25:16.000Z",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "image": null
         },
         {
-          "id": "fd29c5b33a19fca4",
-          "title": "The best Cyber Monday deals we’ve found so far",
-          "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "id": "56528a31e577810e",
+          "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+          "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-01T23:00:00.000Z",
+          "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+          "image": null
+        },
+        {
+          "id": "15fccb5b15655282",
+          "title": "Congress passed a giant infrastructure bill",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
           "source": "The Verge",
           "sourceUrl": "https://theverge.com",
-          "publishedAt": "2026-11-30T21:58:49.000Z",
-          "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in…",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-        },
-        {
-          "id": "ca08b159df1d9c54",
-          "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
-          "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
-          "source": "The Verge",
-          "sourceUrl": "https://theverge.com",
-          "publishedAt": "2026-11-30T21:30:00.000Z",
-          "summary": "The display’s orientation can be flipped to make it easier to read from multiple angles. | Image: Ugreen If you search for “USB-C cables with display” on Amazon, you’ll get countless results of…",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nexodecable.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+          "publishedAt": "2026-12-01T22:59:01.000Z",
+          "summary": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November…",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
         }
       ]
     },
@@ -501,54 +501,54 @@
       "label": "Business",
       "articles": [
         {
-          "id": "bda3c1f598a1c3cf",
-          "title": "One Team From Each Conference That Disappointed This College Football Season",
-          "url": "https://www.forbes.com/sites/tomlayberger/2026/11/30/one-team-from-each-conference-that-disappointed-this-college-football-season/",
+          "id": "1a8fcc84534efbdc",
+          "title": "Billionaire Airbnb CEO Brian Chesky Plans To Sell $44 Million In Company Stock",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/billionaire-airbnb-ceo-brian-chesky-plans-to-sell-44-million-in-company-stock/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-11-30T21:55:43.000Z",
-          "summary": "From Texas A&M in the SEC to Eastern Michigan in the MAC, each conference had a team that failed to come close to meeting preseason expectations.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0ded6e17bf4a9a2acc331c/0x0.jpg?width=960&precrop=3600%2C2400%2Cx0%2Cy0"
+          "publishedAt": "2026-12-02T06:45:09.000Z",
+          "summary": "The planned sale is Chesky’s first in more than three months and is part of a trading plan adopted in late August.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0fbddaa3fe9239d57442c5/0x0.jpg?width=960&precrop=3685%2C2074%2Cx0%2Cy0"
         },
         {
-          "id": "e4c42532a425c2ce",
-          "title": "Why RCAs Aren’t A Silver Bullet For Canadian NHL Teams",
-          "url": "https://www.forbes.com/sites/ericmacramalla/2026/11/30/why-rcas-arent-a-silver-bullet-for-canadian-nhl-teams/",
-          "source": "Forbes",
-          "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-11-30T21:50:29.000Z",
-          "summary": "Retirement Compensation Arrangements can help Canadian NHL teams offset their tax disadvantage, but it's not a silver bullet.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0dec9a0bbc146b15e9a2f0/0x0.jpg"
+          "id": "90eb10902e275b38",
+          "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+          "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+          "source": "Business News",
+          "sourceUrl": "https://cnbc.com",
+          "publishedAt": "2026-12-02T06:00:01.000Z",
+          "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+          "image": null
         },
         {
-          "id": "e5a36cc317c7e7c8",
-          "title": "Carlos Alcaraz Can Lock Up Player Of The Decade In 2027",
-          "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/11/30/carlos-alcaraz-can-lock-up-player-of-the-decade-in-2027/",
+          "id": "93aae3a38dcee2d7",
+          "title": "Mega Millions Jackpot Rises To $734 Million—Here’s What The Winner Could Take Home",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/mega-millions-jackpot-rises-to-734-million-heres-what-the-winner-could-take-home/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-11-30T21:23:17.000Z",
-          "summary": "Despite his recent setback at the Davis Cup, Carlos Alcaraz could already be the ATP Tour's player of the decade.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b06f393ce12fa74d9116d93/0x0.jpg"
+          "publishedAt": "2026-12-02T05:55:19.000Z",
+          "summary": "This is the fourth-biggest lottery jackpot and second-biggest Mega Millions jackpot of 2026 so far.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0fb2616ecda0f10d53c91f/0x0.jpg?width=960&precrop=3572%2C2009%2Cx0%2Cy0"
         },
         {
-          "id": "617ec67852d2c89b",
-          "title": "Anthropic Soars 16%—Hitting $100 For First Time Since IPO",
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-soars-16-hitting-100-for-first-time-since-ipo/",
+          "id": "18286198c3cca891",
+          "title": "MLB Lockout Officially Begins—Here’s What It Means For The 2027 Season",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/02/mlb-lockout-officially-begins-heres-what-it-means-for-the-2027-season/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-11-30T21:12:29.000Z",
-          "summary": "The company’s share price was finally trading above the $97.17 closing price after its first day of trading.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0db9b6d56d3d9587a5e296/0x0.jpg?width=960&precrop=2773%2C1559%2Cx0%2Cy47"
+          "publishedAt": "2026-12-02T05:41:06.000Z",
+          "summary": "The MLB Players Association is still at odds with owners over whether the league should implement a salary cap.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0f68456ecda0f10d53c915/0x0.jpg?width=960"
         },
         {
-          "id": "000ab7629bb29dc7",
-          "title": "Trump’s Business Allies Only Loosely Adopt ‘Super Intelligence’ As President Seeks Mandatory Usage",
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trumps-business-allies-only-loosely-adopt-super-intelligence-as-president-seeks-mandatory-usage/",
+          "id": "e6643a68872ae38e",
+          "title": "Wrestlepalooza Has Its First Match, And It's The Intercontinental Title Rematch Ethan Page Tried To Avoid",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/02/wrestlepalooza-has-its-first-match-and-its-the-intercontinental-title-rematch-ethan-page-tried-to-avoid/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-11-30T21:04:19.000Z",
-          "summary": "Trump signed an executive order at the end of September instructing executive branch agencies to use “Super Intelligence” instead of “Artificial Intelligence.”",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6abc421aff866381980f87d8/0x0.jpg?width=960&precrop=3668%2C2443%2Cx0%2Cy0"
+          "publishedAt": "2026-12-02T05:29:24.000Z",
+          "summary": "WWE Wrestlepalooza 2026 is Dec. 12 at RAC Arena in Perth. Start time, how to watch on ESPN and Netflix, and the first match: Ethan Page vs. Chad Gable.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b0fac2797c88919752aa346/0x0.jpg?width=960&precrop=1962%2C1105%2Cx0%2Cy72"
         }
       ]
     },
@@ -556,54 +556,54 @@
       "label": "Fashion — Men",
       "articles": [
         {
-          "id": "62ce4018188a44c5",
-          "title": "Netflix Gives Anime Its Own Front Door With the Global \"Home of Anime\" Hub",
-          "url": "https://hypebeast.com/2026/11/netflix-home-of-anime-hub-global-launch-news-info",
+          "id": "3e3e2b5aee7df40d",
+          "title": "Porsche's One-of-One 'Project Gold' 911 Turbo S Heads to Auction With a $4 Million USD Estimate",
+          "url": "https://hypebeast.com/2026/12/porsche-one-of-one-project-gold-911-turbo-s-rm-sothebys-auction-4-million-usd-estimate",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-11-30T22:00:11.000Z",
-          "summary": "Summary Netflix launches its dedicated \"Home of Anime\" hub globally starting December 1, 2026.The immersive space features personalized recommendations and region-specific curated rows.A new Monthly…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fnetflix-home-of-anime-hub-global-launch-news-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-02T06:26:40.000Z",
+          "summary": "Summary Porsche's one-of-a-kind 993-series 911 Turbo S \"Project Gold\" is returning to the auction block eight years after its initial $3.415 million USD saleHand-assembled by Porsche Classic using…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fporsche-one-of-one-project-gold-911-turbo-s-rm-sothebys-auction-4-million-usd-estimate-000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "d7bd49c79cd7c01d",
-          "title": "13 Menswear Sales Worth Shopping on Cyber Monday",
-          "url": "https://www.esquire.com/style/mens-fashion/a74480040/mens-clothing-deals-black-friday-2026/",
-          "source": "Style",
-          "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-11-30T19:31:00.000Z",
-          "summary": "Here’s how to save big on Lacoste polos, Filson jackets, and designer menswear.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/0db302ad-4c3b-4cdb-a48f-8697e8e07b04.jpg"
+          "id": "81928110596d88db",
+          "title": "Mountain Research and TAION Reunite for Reversible Down Collection",
+          "url": "https://hypebeast.com/2026/12/mountain-research-taion-second-collab-release-info",
+          "source": "Hypebeast",
+          "sourceUrl": "https://hypebeast.com",
+          "publishedAt": "2026-12-02T05:51:34.000Z",
+          "summary": "Summary The second collaboration pairs TAION down staples with archival GENERAL RESEARCH sukajan embroidery.Four reversible, 800-fill-power silhouettes come in gray, navy, and black.The collection is…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fmountain-research-x-taion-second-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "bcf711af03337b61",
-          "title": "Our Favorite Lacoste Polo Is Dirt Cheap on Amazon for Cyber Monday",
-          "url": "https://www.esquire.com/style/a71459412/amazon-lacoste-sale/",
-          "source": "Style",
-          "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-11-30T17:07:00.000Z",
-          "summary": "Don’t miss your chance to save up to 50% on a perennial favorite.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/08e186fd-619e-42b4-81f5-2d54221d21a3.png"
+          "id": "5b8608ca5802449d",
+          "title": "Tom Wood Opens Its Fifth Japanese Store Inside a 150-Year-Old Kyoto Machiya House",
+          "url": "https://hypebeast.com/2026/12/tom-wood-opens-fifth-japanese-store-inside-150-year-old-kyoto-machiya-house-news",
+          "source": "Hypebeast",
+          "sourceUrl": "https://hypebeast.com",
+          "publishedAt": "2026-12-02T04:18:52.000Z",
+          "summary": "Summary Tom Wood has opened Tom Wood House, its fifth retail location in Japan, inside a 150-year-old traditional Machiya house off Sanjo-dori in KyotoDeveloped in collaboration with TORAFU…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftom-wood-opens-fifth-japanese-store-inside-150-year-old-kyoto-machiya-house-news-000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "fcbde7d7eafbc9fe",
-          "title": "Citizen’s Doctor Doom Watch Is the Avengers: Doomsday Merch You Deserve",
-          "url": "https://www.esquire.com/style/mens-accessories/a74533338/citizen-doctor-doom-watch-avengers-doomsday/",
-          "source": "Style",
-          "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-11-30T16:46:55.000Z",
-          "summary": "The Japanese watchmaker’s latest Marvel collaboration celebrates Robert Downey Jr.’s new alter ego.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/7fff98f0-ea77-458c-b569-99355905f862.jpeg"
+          "id": "fc53ce931bc7de89",
+          "title": "Prada Group Officially Rebrands as 1913 Group to Spotlight Expanding Luxury Portfolio",
+          "url": "https://hypebeast.com/2026/12/prada-group-officially-rebrands-1913-group-announcement",
+          "source": "Hypebeast",
+          "sourceUrl": "https://hypebeast.com",
+          "publishedAt": "2026-12-02T03:49:32.000Z",
+          "summary": "Summary Prada Group has renamed itself 1913 Group, effective immediately, paying tribute to the year the first Prada store opened in MilanChief marketing officer Lorenzo Bertelli stated the move…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fprada-group-officially-rebrands-1913-group-announcement-000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "a815e32f767e0c59",
-          "title": "The 70+ Best Cyber Monday Deals We’re Shopping Today",
-          "url": "https://www.esquire.com/style/a74379168/editors-favorite-black-friday-deals-2026/",
-          "source": "Style",
-          "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-11-30T15:48:00.000Z",
-          "summary": "Sales are all over the place, but we found the ones worth acting on.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/4f68f14e-9095-4beb-aac6-c7be476bdb81.jpg"
+          "id": "6dfd67f92c5b7f17",
+          "title": "‘One-Punch Man’ Season 3 Part 2 Locks in Early January Premiere With a New Teaser Trailer",
+          "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-trailer-cast-release-info",
+          "source": "Hypebeast",
+          "sourceUrl": "https://hypebeast.com",
+          "publishedAt": "2026-12-02T03:46:58.000Z",
+          "summary": "Summary A new teaser trailer for One-Punch Man Season 3 Part 2 confirms the anime's return for January 9, 2027.Yōko Hikasa and Mitsuo Iwata join as Monster Association villains Psykos and the Ugly…",
+          "image": null
         }
       ]
     },
@@ -611,54 +611,54 @@
       "label": "Architecture",
       "articles": [
         {
-          "id": "4a3ea87343db86d9",
-          "title": "90 Best Cyber Monday Furniture Deals for Design Connoisseurs (2026)",
-          "url": "https://www.architecturaldigest.com/story/cyber-monday-furniture-deals-11-30-2026",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-11-30T22:37:00.000Z",
-          "summary": "Consider this a sign to invest in that sofa, bed frame, or dining table you’ve been eyeing",
-          "image": "https://media.architecturaldigest.com/photos/6920bf70da6194734dc4b647/master/pass/AM_3.jpg"
-        },
-        {
-          "id": "66a06521aba76eba",
-          "title": "21 Best Cyber Monday Mattress Deals: 60% Off AD Favorites (2026)",
-          "url": "https://www.architecturaldigest.com/story/cyber-monday-mattress-deals-11-30-2026",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-11-30T22:05:00.000Z",
-          "summary": "Now’s your last chance to get over $1,000 off our editors’ favorite luxury beds",
-          "image": "https://media.architecturaldigest.com/photos/691f641dfce68f4e56f99c59/master/pass/20241114_Marin_ADGenesis_412%20copy.jpg"
-        },
-        {
-          "id": "f7a24736283f664d",
-          "title": "102 Best Cyber Monday Home Deals, Vetted by AD Editors (2026)",
-          "url": "https://www.architecturaldigest.com/story/cyber-monday-home-deals-11-30-2026",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-11-30T21:56:46.000Z",
-          "summary": "Christmas trees, copper cookware, and cashmere sheets are up to 70% off, along with a few designer favorites—until midnight",
-          "image": "https://media.architecturaldigest.com/photos/691f8ac452cf1dcd17bc42a5/master/pass/AD0923_DUPONT_9%20copy.jpg"
-        },
-        {
-          "id": "e5898c174d58de5f",
-          "title": "13 must-see design installations during Miami art week 2026",
-          "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
+          "id": "c1c9e193486bc4d7",
+          "title": "Prada Group changes name to 1913 Group to \"reflect the evolution of the group\"",
+          "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
           "source": "Dezeen",
           "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-11-30T21:17:03.000Z",
-          "summary": "Brands such as Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week. As is…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg"
+          "publishedAt": "2026-12-02T06:00:00.000Z",
+          "summary": "Italian conglomerate Prada Group has announced that it is changing its name to 1913 Group, effective immediately. The post Prada Group changes name to 1913 Group to \"reflect the evolution of the…",
+          "image": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq-1024x1024.jpg"
         },
         {
-          "id": "3c29b7f220a83685",
-          "title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
-          "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi/",
-          "source": "Dezeen",
-          "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-11-30T21:00:00.000Z",
-          "summary": "The right lighting design can transform a building’s identity into one that responds to events or celebrations rather than just “existing within them”, says Signify’s Sameer Sodhi. Sodhi, who is…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/11/Signify-_dezeen_2364_col_0-1024x1024.jpg"
+          "id": "db2aa53d9e110bfc",
+          "title": "11 Best Airbnbs in Rome With Historic Design (2026)",
+          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-rome-italy",
+          "source": "Architectural Digest",
+          "sourceUrl": "https://architecturaldigest.com",
+          "publishedAt": "2026-12-02T02:54:08.000Z",
+          "summary": "Wake up to ornate frescoes, marbled columns, and soaring ceilings",
+          "image": "https://media.architecturaldigest.com/photos/6b0f34e018c776487386cb5c/master/pass/_DSC0001.jpg"
+        },
+        {
+          "id": "5abcee19db20cb4e",
+          "title": "Beijing The Ongoing Future Exhibition / KiKi ARCHi",
+          "url": "https://www.archdaily.com/1189501/beijing-the-ongoing-future-exhibition-kiki-archi",
+          "source": "ArchDaily Global",
+          "sourceUrl": "https://archdaily.com",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "summary": "Lenovo and UCCA Lab present 'The Ongoing Future: AI Art Experience' in Beijing, offering a glimpse into a new future driven by AI technology. The 2,100 sqm exhibition space is designed by Yoshihiko…",
+          "image": "https://images.adsttc.com/media/images/6b0e/83d4/98bf/8f01/883a/27e7/newsletter/beijing-the-ongoing-future-exhibition-kiki-archi_20.jpg?1796113385"
+        },
+        {
+          "id": "b71392a4c768810d",
+          "title": "12 Best Flush Mount Ceiling Lights for Low Ceilings or Rentals",
+          "url": "https://www.architecturaldigest.com/story/best-flush-mounts",
+          "source": "Architectural Digest",
+          "sourceUrl": "https://architecturaldigest.com",
+          "publishedAt": "2026-12-01T21:57:52.000Z",
+          "summary": "A low ceiling rules out a dramatic pendant, but it doesn't rule out raw silk, sugar glass, or capiz lighting",
+          "image": "https://media.architecturaldigest.com/photos/6b0f3649f478ced86399dd38/master/pass/2024OCT_Dusen_AD__0104%201%20copy.jpg"
+        },
+        {
+          "id": "b5681328e29510ac",
+          "title": "AD’s 12 Days of Gifting",
+          "url": "https://www.architecturaldigest.com/story/ad-12-days-of-gifting",
+          "source": "Architectural Digest",
+          "sourceUrl": "https://architecturaldigest.com",
+          "publishedAt": "2026-12-01T21:52:00.000Z",
+          "summary": "Count down to the holidays with our curated gifting advent calendar",
+          "image": "https://media.architecturaldigest.com/photos/6b0effc2e099b5bfccc90d37/master/pass/261120_AJ_AD0128_Numbered_new.jpg"
         }
       ]
     }
