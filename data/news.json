@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-04T18:36:19.975Z",
+  "generatedAt": "2026-12-05T18:33:46.917Z",
   "isSample": false,
   "categories": {
     "world": {
       "label": "World",
       "articles": [
         {
-          "id": "27c5d4d59ec169f4",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "id": "2e85b3299bc6649f",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:34:47.000Z",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
+          "publishedAt": "2026-12-05T18:08:07.000Z",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
         },
         {
-          "id": "dfe69008c70f8977",
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:33:59.000Z",
-          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
-        },
-        {
-          "id": "cbe6a091e3bb4014",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:24:10.000Z",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "id": "21a6cb4d89512710",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:19:52.000Z",
-          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "88aa0dd3b9cd3391",
-          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-          "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+          "id": "2cff6fcc662d0084",
+          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-12-04T18:00:30.000Z",
-          "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+          "publishedAt": "2026-12-05T17:15:37.000Z",
+          "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
           "image": null
+        },
+        {
+          "id": "bfa5a24d1f13b678",
+          "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+          "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "sourceUrl": "https://aljazeera.com",
+          "publishedAt": "2026-12-05T17:04:52.000Z",
+          "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+          "image": null
+        },
+        {
+          "id": "a7d6beb7ac094d23",
+          "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+          "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "sourceUrl": "https://aljazeera.com",
+          "publishedAt": "2026-12-05T17:00:39.000Z",
+          "summary": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
+          "image": null
+        },
+        {
+          "id": "087feec2b4ba85aa",
+          "title": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "sourceUrl": "https://feeds.bbci.co.uk",
+          "publishedAt": "2026-12-05T16:59:38.000Z",
+          "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
         }
       ]
     },
@@ -61,60 +61,70 @@
       "label": "Crypto",
       "articles": [
         {
-          "id": "ba07020cf25aec52",
-          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-          "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-12-04T18:15:47.000Z",
-          "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two…",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png"
-        },
-        {
-          "id": "88005961a5a96178",
-          "title": "CFTC sets out public-interest test for prediction markets",
-          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph.com News",
-          "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-12-04T17:48:49.000Z",
-          "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
-        },
-        {
-          "id": "24b14885fb6993ca",
-          "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-          "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-12-04T17:36:03.000Z",
-          "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg"
-        },
-        {
-          "id": "1536335b05a3e9d3",
-          "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-          "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph.com News",
-          "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-12-04T17:18:57.000Z",
-          "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
-        },
-        {
-          "id": "a557843c428e27ce",
-          "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-          "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+          "id": "3fea09f015696301",
+          "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
           "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
           "sourceUrl": "https://coindesk.com",
-          "publishedAt": "2026-12-04T17:11:04.000Z",
-          "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-          "image": "https://cdn.sanity.io/images/s3y3vcno/production/4fa4a2a8d5048a9e3deb5174673798ba2a1f3b71-4486x2523.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+          "publishedAt": "2026-12-05T17:56:00.000Z",
+          "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "id": "8c6c897f6bbf1e61",
+          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "source": "Decrypt",
+          "sourceUrl": "https://decrypt.co",
+          "publishedAt": "2026-12-05T17:01:02.000Z",
+          "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg"
+        },
+        {
+          "id": "d7b7c78dacda5fea",
+          "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+          "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "sourceUrl": "https://coindesk.com",
+          "publishedAt": "2026-12-05T16:10:48.000Z",
+          "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/35efd4d2f1355b77e45c3fa0354688b974aa2550-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "id": "93913e9175683a23",
+          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "source": "Decrypt",
+          "sourceUrl": "https://decrypt.co",
+          "publishedAt": "2026-12-05T16:01:02.000Z",
+          "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help…",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png"
+        },
+        {
+          "id": "043a2bf5f6f78168",
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph.com News",
+          "sourceUrl": "https://cointelegraph.com",
+          "publishedAt": "2026-12-05T14:31:00.000Z",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
         }
       ]
     },
     "economy": {
       "label": "Economy",
       "articles": [
+        {
+          "id": "5683151c8f767e6c",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+          "source": "Economy",
+          "sourceUrl": "https://cnbc.com",
+          "publishedAt": "2026-12-05T13:00:01.000Z",
+          "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+          "image": null
+        },
         {
           "id": "b1dbc236e7ba830f",
           "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -154,16 +164,6 @@
           "publishedAt": "2026-12-04T09:46:44.000Z",
           "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
           "image": null
-        },
-        {
-          "id": "1378d28890b09aa8",
-          "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-          "source": "Economy",
-          "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-12-04T06:03:37.000Z",
-          "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-          "image": null
         }
       ]
     },
@@ -171,54 +171,54 @@
       "label": "Politics",
       "articles": [
         {
-          "id": "27c5d4d59ec169f4",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:34:47.000Z",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
-        },
-        {
-          "id": "117f23a5bb042dce",
-          "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:26:00.000Z",
-          "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "id": "ab0fc29fcc765a40",
-          "title": "Council leader quits after 'hostile' behaviour row",
-          "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-04T18:17:02.000Z",
-          "summary": "Councillor Patrick Harley steps down following a damning report.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0074/live/a5a1a920-efcf-11f1-99a1-253766e7ad8b.png"
-        },
-        {
-          "id": "ff5e4219168440e9",
-          "title": "Harvard delays House new member orientation after picket-line boycott",
-          "url": "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
+          "id": "583795f02d31918d",
+          "title": "Live updates: Nidal Hasan execution scheduled at Fort Hood; Trump names Waltz press secretary",
+          "url": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-04T18:05:37.000Z",
-          "summary": "An incoming member of Congress says that Harvard University had to delay its orientation for new lawmakers after dozens said they would not attend due to ongoing union strikes against the school.…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/house_freshmen_120th_111226gn09_w.jpg?w=900"
+          "publishedAt": "2026-12-05T18:07:35.000Z",
+          "summary": "Convicted mass shooter Nidal Hasan is scheduled to be put to death at 2 p.m. EST on Saturday, marking the U.S. military’s first execution by firing squad since World War II. The military plans to…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338783065135-e1796493995121.jpg?w=900"
         },
         {
-          "id": "291f345359df61f0",
-          "title": "Now is the time to rectify the injustice done to Gen. John D. Lavelle",
-          "url": "https://thehill.com/opinion/congress-blog/6258756-ndaa-fix-john-lavelle/",
+          "id": "92729aa07ccdbf1c",
+          "title": "All sides of the Iran War are finding incentives to escalate",
+          "url": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-04T18:00:00.000Z",
-          "summary": "Rep. Don Bacon is calling on Congress and the Department of Defense to restore Air Force Gen. John D. Lavelle's four-star retired rank through the 2027 National Defense Authorization Act following…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/pentagon_111826gn03_w.jpg?w=900"
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "summary": "The global economy is rapidly accelerating towards a horizon in which all three sides of this war are incentivized to escalate unilaterally.",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/iran_basij_revolutionary_guard_11022026_AP26306522648222-2.jpg?w=900"
+        },
+        {
+          "id": "8278e3fef9fa3599",
+          "title": "CDC releases measles alert as cases climb",
+          "url": "https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/",
+          "source": "TheHill.com Just In",
+          "sourceUrl": "https://thehill.com",
+          "publishedAt": "2026-12-05T17:59:32.000Z",
+          "summary": "The Centers for Disease Control and Prevention (CDC) issued its first health alert on measles in over a year late Friday as total infections across the country near 7,000. In the notice, the CDC said…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP25239448870898-e1783427546954.jpg?w=900"
+        },
+        {
+          "id": "22f74353e0c67a6b",
+          "title": "Huang set to appear before House Intelligence Committee",
+          "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
+          "source": "TheHill.com Just In",
+          "sourceUrl": "https://thehill.com",
+          "publishedAt": "2026-12-05T17:29:15.000Z",
+          "summary": "Embattled Nvidia CEO Jensen Huang is set to testify before the House Intelligence Committee next week amid the fallout of a national security scandal surrounding his extramarital affairs. “The…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=900"
+        },
+        {
+          "id": "549bdb663f18b471",
+          "title": "The Memo: Jensen Huang controversy exposes Trump’s weaker hold on GOP",
+          "url": "https://thehill.com/homenews/analysis/6260720-senate-questions-jensen-huang-ai/",
+          "source": "TheHill.com Just In",
+          "sourceUrl": "https://thehill.com",
+          "publishedAt": "2026-12-05T17:00:00.000Z",
+          "summary": "The furor over Nvidia CEO Jensen Huang is revealing a post-midterms Republican Party that is more willing to go against President Trump’s marching orders – for now, at least. The questioning of Huang…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337724497589-e1796395533964.jpg?w=900"
         }
       ]
     },
@@ -226,53 +226,53 @@
       "label": "AI",
       "articles": [
         {
-          "id": "991c0bb3380864bb",
-          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-          "source": "MIT Technology Review",
-          "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-12-04T13:10:00.000Z",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth…",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840"
-        },
-        {
-          "id": "dfd920e066291a22",
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "id": "8925283b2a21f1ae",
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-04T13:00:00.000Z",
-          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "publishedAt": "2026-12-05T16:45:11.000Z",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
           "image": null
         },
         {
-          "id": "81df4b47cf7aa6e2",
-          "title": "Here’s how AI is hijacking the drug industry from the inside",
-          "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-          "source": "MIT Technology Review",
-          "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-12-04T10:00:00.000Z",
-          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab…",
-          "image": null
-        },
-        {
-          "id": "1d07813138834644",
-          "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-          "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-          "source": "MIT Technology Review",
-          "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-12-04T10:00:00.000Z",
-          "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to…",
-          "image": null
-        },
-        {
-          "id": "8b6fa013cae634e7",
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "id": "b60826091ad0e17e",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-04T00:35:52.000Z",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "publishedAt": "2026-12-05T01:29:08.000Z",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "image": null
+        },
+        {
+          "id": "dde2fffd59d46fa3",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-05T00:14:47.000Z",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "image": null
+        },
+        {
+          "id": "0e8759300aa8b9e3",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-04T22:07:35.000Z",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "image": null
+        },
+        {
+          "id": "a37aed59ac67f88c",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-04T21:02:42.000Z",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
           "image": null
         }
       ]
@@ -281,54 +281,54 @@
       "label": "Trends",
       "articles": [
         {
-          "id": "c38fcd1946f91cee",
-          "title": "Bill Gates wants Congress to give employers a reason to keep hiring people",
-          "url": "https://www.fastcompany.com/91653221/bill-gates-wants-congress-to-give-employers-a-reason-to-keep-hiring-people",
+          "id": "ee63a1d8206fafc7",
+          "title": "Want to increase your ROI on AI? Bridge the AI-culture gap",
+          "url": "https://www.fastcompany.com/91631691/want-to-increase-roi-on-ai-bridge-the-ai-culture-gap-leadership-ai",
           "source": "Fast Company",
           "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-12-04T18:00:00.000Z",
-          "summary": "Bill Gates wants Congress to prepare for AI-related job displacement using one of its most powerful tools: the tax code. In an open letter to the incoming Congress, the Microsoft cofounder called for…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91653221-bill-gates-congress-employers.jpg"
+          "publishedAt": "2026-12-05T13:43:00.000Z",
+          "summary": "The head of AI transformation at a major global logistics company was facing a dilemma. The company had recently invested a lot of capital in building infrastructure for AI transformation but its…",
+          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91631691-Leadership-Want-to-increase-ROI-on-AI-Bridge-the-AI-culture-gap-.jpg"
         },
         {
-          "id": "cc488cebbfde6d68",
-          "title": "New COVID variant ‘PJ’ is spreading ahead of the holidays. Here’s where infections are rising",
-          "url": "https://www.fastcompany.com/91653296/new-covid-variant-pj-is-spreading-ahead-of-the-holidays-heres-where-infections-are-rising",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-12-04T17:33:58.000Z",
-          "summary": "Winter is nearly upon us, and with it comes all kinds of viruses, including those that cause the common cold, influenza, and, of course, COVID-19. Heading into the holidays, there’s a new strain of…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91653296-covid-pj-variant-map.jpg"
+          "id": "7f9749b1ae5d7d5d",
+          "title": "Overgrown Open-World RPG - Roadless Takes Text-Based Role-Playing Into A Vast, Atmospheric Open Worl (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/overgrown-open-world-rpg",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-05T13:11:00.000Z",
+          "summary": "(TrendHunter.com) Moral Anxiety Studio is taking text-based role-playing beyond traditional branching adventures with Roadless, an open-world game set in a landscape where nature is reclaiming the…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/659/659431/659431_1_468.jpeg"
         },
         {
-          "id": "743f901def18c1ba",
-          "title": "Trump’s contentious arch now faces not one but two blocks from federal judges",
-          "url": "https://www.fastcompany.com/91653173/trumps-contentious-arch-now-faces-not-one-but-two-blocks-from-federal-judges",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-12-04T17:15:42.000Z",
-          "summary": "A second federal judge late Thursday blocked President Donald Trump’s proposed memorial arch, putting up an additional legal barrier against one of the administration’s most contentious projects…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/AP26317645527330.jpg"
+          "id": "0f82ffa2721f3b8a",
+          "title": "Humanoid Aircraft Inspection Systems - Asylon Integrates Agility's Digit Into Aircraft Inspections (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/humanoid-aircraft-inspection-systems",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-05T12:51:00.000Z",
+          "summary": "(TrendHunter.com) Asylon Robotics is advancing humanoid aircraft inspection systems through a partnership with Agility Robotics under a multimillion-dollar U.S. Air Force contract. The 18-month…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/659/659420/659420_1_468.jpeg"
         },
         {
-          "id": "9fcbfc712811f13d",
-          "title": "Building your personal brand matters more than ever. Here’s how to do it the smart way",
-          "url": "https://www.fastcompany.com/91647063/building-your-personal-brand-matters-more-than-ever-heres-how-to-do-it-the-smart-way",
-          "source": "Fast Company",
-          "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-12-04T16:45:00.000Z",
-          "summary": "Even if you’re not actively curating a personal brand, you have one. The question is whether you’re making it work for you. In this FC Live, reporter Grace Snelling speaks with Andrew Yeung, founder…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647063-fc-live-branding.jpg"
+          "id": "8f3e6fb4c974b306",
+          "title": "Festive Collectible Restaurant Cups - Dickey’s Introduces Its Limited-Edition Big Holiday Cup (TrendHunter.com)",
+          "url": "https://www.trendhunter.com/trends/festive-collectible-restaurant-cups",
+          "source": "TREND HUNTER",
+          "sourceUrl": "https://trendhunter.com",
+          "publishedAt": "2026-12-05T12:11:00.000Z",
+          "summary": "(TrendHunter.com) Dickey’s Barbecue Pit is expanding its festive collectible restaurant cups with the introduction of the Big Holiday Cup, marking the conclusion of its 85th-anniversary commemorative…",
+          "image": "https://cdn.trendhunterstatic.com/phpthumbnails/659/659416/659416_1_468.jpeg"
         },
         {
-          "id": "7042b3828150b0a6",
-          "title": "‘I don’t believe a single word you say’: Nvidia faces only more scrutiny after CEO’s congressional testimony",
-          "url": "https://www.fastcompany.com/91653164/i-dont-believe-single-word-you-say-nvidia-faces-only-more-scrutiny-after-ceos-congressional-testimony",
+          "id": "6caa3ea4f717868a",
+          "title": "Costco’s co-founder built a $440 billion retail giant thanks to a big lesson from his first boss",
+          "url": "https://www.fastcompany.com/91653138/costcos-co-founder-built-440-billion-retail-giant-thanks-big-lesson-first-boss",
           "source": "Fast Company",
           "sourceUrl": "https://fastcompany.com",
-          "publishedAt": "2026-12-04T16:30:00.000Z",
-          "summary": "As Nvidia CEO Jensen Huang testified to lawmakers in Washington this week, the artificial intelligence chip giant was holding its developer conference exalting the possibility of putting the…",
-          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/AP26337552924062.jpg"
+          "publishedAt": "2026-12-05T12:00:00.000Z",
+          "summary": "As a college student at San Diego Junior College, Sinegal wanted to find a job that fit his schedule. A friend told him about a new warehouse club, FedMart, that needed help stocking shelves. The…",
+          "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/james-sinegal-costco-inc-92993144.webp"
         }
       ]
     },
@@ -336,54 +336,54 @@
       "label": "Stock Market",
       "articles": [
         {
-          "id": "f080e9c75843b1b1",
-          "title": "Why has the stock market’s most famous predictor failed?",
-          "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-          "source": "MarketWatch.com",
-          "sourceUrl": "https://feeds.content.dowjones.io",
-          "publishedAt": "2026-12-04T18:34:00.000Z",
-          "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-          "image": "https://images.mktw.net/im-56272566"
-        },
-        {
-          "id": "b10d790294acc58a",
-          "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-          "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-          "source": "MarketWatch.com",
-          "sourceUrl": "https://feeds.content.dowjones.io",
-          "publishedAt": "2026-12-04T18:33:00.000Z",
-          "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-          "image": "https://images.mktw.net/im-03171916"
-        },
-        {
-          "id": "41acb1447e5ca0e5",
-          "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
-          "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-          "source": "MarketWatch.com",
-          "sourceUrl": "https://feeds.content.dowjones.io",
-          "publishedAt": "2026-12-04T18:30:00.000Z",
-          "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-          "image": "https://images.mktw.net/im-35031093"
-        },
-        {
-          "id": "f29af8c7d36a5384",
-          "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-          "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-          "source": "Investing",
-          "sourceUrl": "https://cnbc.com",
-          "publishedAt": "2026-12-04T18:25:37.000Z",
-          "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-          "image": null
-        },
-        {
-          "id": "897cd1e63bc96101",
-          "title": "Bitcoin slumps below $50k, crypto-exposed stocks fall amid AI security fears",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+          "id": "00f3f28844c4c52c",
+          "title": "UK spy chief warns AI’s rapid growth risks surging beyond human control",
+          "url": "https://www.investing.com/news/economy-news/uk-spy-chief-warns-ais-rapid-growth-risks-surging-beyond-human-control-5069101",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-04T18:23:49.000Z",
+          "publishedAt": "2026-12-05T18:09:03.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/news/moved_LYNXMPEI850WX_L.jpg"
+          "image": "https://content-media.investing.com/news/LYNXMPEM430P3_1200_L.jpg"
+        },
+        {
+          "id": "9af8c49eeb659016",
+          "title": "Major Talos Energy shareholder sells $53.2M in common stock",
+          "url": "https://www.investing.com/news/insider-trading-news/major-talos-energy-shareholder-sells-532m-in-common-stock-93CH-5069098",
+          "source": "All News",
+          "sourceUrl": "https://investing.com",
+          "publishedAt": "2026-12-05T18:01:18.000Z",
+          "summary": "",
+          "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+        },
+        {
+          "id": "f4b5205741872c84",
+          "title": "Walmart executive sells $416,458 in company stock",
+          "url": "https://www.investing.com/news/insider-trading-news/walmart-executive-sells-416458-in-company-stock-93CH-5069097",
+          "source": "All News",
+          "sourceUrl": "https://investing.com",
+          "publishedAt": "2026-12-05T18:01:13.000Z",
+          "summary": "",
+          "image": "https://content-media.investing.com/news/LYNXNPEC4H00N_M.jpg"
+        },
+        {
+          "id": "f131b82556d813af",
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+          "source": "MarketWatch.com",
+          "sourceUrl": "https://feeds.content.dowjones.io",
+          "publishedAt": "2026-12-05T18:01:00.000Z",
+          "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+          "image": "https://images.mktw.net/im-08451814"
+        },
+        {
+          "id": "58b4fca39bfeee0f",
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+          "source": "MarketWatch.com",
+          "sourceUrl": "https://feeds.content.dowjones.io",
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+          "image": "https://images.mktw.net/im-88187690"
         }
       ]
     },
@@ -446,54 +446,54 @@
       "label": "Technology",
       "articles": [
         {
-          "id": "185b5f2cdfcd5302",
-          "title": "The European Space Agency is seeking its own human spaceflight program",
-          "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-04T18:27:06.000Z",
-          "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
+          "id": "601ea175c07c5eec",
+          "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+          "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-05T17:00:00.000Z",
+          "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+          "image": null
         },
         {
-          "id": "7883b7df236b26b0",
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+          "id": "8925283b2a21f1ae",
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-05T16:45:11.000Z",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "image": null
+        },
+        {
+          "id": "f2f0fc4c341458c7",
+          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-05T16:15:00.000Z",
+          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "image": null
+        },
+        {
+          "id": "169b2362f1e28b29",
+          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+          "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
           "source": "The Verge",
           "sourceUrl": "https://theverge.com",
-          "publishedAt": "2026-12-04T17:53:03.000Z",
-          "summary": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge Black Friday has…",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+          "publishedAt": "2026-12-05T15:58:00.000Z",
+          "summary": "Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation…",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
         },
         {
-          "id": "882a29a9d7467fcc",
-          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-          "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-04T17:37:42.000Z",
-          "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
-        },
-        {
-          "id": "0f0f821da59a9f71",
-          "title": "Research roundup: 6 cool science stories we almost missed",
-          "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-04T17:10:18.000Z",
-          "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg"
-        },
-        {
-          "id": "774b859ebbdda7db",
-          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-          "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-04T16:16:49.000Z",
-          "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg"
+          "id": "6837082ad86e0fef",
+          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+          "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-05T15:18:36.000Z",
+          "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+          "image": null
         }
       ]
     },
@@ -501,54 +501,54 @@
       "label": "Business",
       "articles": [
         {
-          "id": "21c51ba59795be15",
-          "title": "Judge Clears Way For Two-Year Kennedy Center Closure",
-          "url": "https://www.forbes.com/sites/conormurray/2026/12/04/judge-clears-way-for-two-year-kennedy-center-closure/",
+          "id": "f2b29c5451ca8030",
+          "title": "NYT ‘Connections’ #1274 Hints And Answers For Sunday, December 6",
+          "url": "https://www.forbes.com/sites/erikkain/2026/12/05/nyt-connections-1274-hints-and-answers-for-sunday-december-6/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-04T18:01:33.000Z",
-          "summary": "A federal judge ruled Friday the Kennedy Center can proceed with a plan to close for two years of renovations after blocking the plan months ago.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6ac2654bef88ac3b5df31a4e/0x0.jpg?width=960&precrop=1617%2C909%2Cx119%2Cy55"
+          "publishedAt": "2026-12-05T17:22:47.000Z",
+          "summary": "Looking for today's NYT Connections hints? Some help and the answers for today's game are right here to help keep your streak alive.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6897b0fa9d5fa5836ab3a53d/0x0.jpg?width=960"
         },
         {
-          "id": "94339b2a02ed28c0",
-          "title": "Elon Musk Loses $37 Billion Friday As Tesla And SpaceX Shares Slide",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/04/elon-musk-loses-37-billion-friday-as-tesla-and-spacex-shares-slide/",
+          "id": "0ab2a9e32ddd7aab",
+          "title": "Major League Baseball Player’s Association Begins $225,000 Stipends",
+          "url": "https://www.forbes.com/sites/berniepleskoff/2026/12/05/major-league-baseball-players-association-begins-225000-stipends/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-04T17:49:43.000Z",
-          "summary": "Talks of a merger between SpaceX and Tesla have reportedly stalled.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b12fb2ac4921f2bb08400ec/0x0.jpg?width=960"
+          "publishedAt": "2026-12-05T17:06:59.000Z",
+          "summary": "Major League Baseball Players on team 40-man rosters will begin receiving a $225,000 stipend, beginning in January.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b143e5b7ed86e05eab187b9/0x0.jpg"
         },
         {
-          "id": "27f5378692c4b046",
-          "title": "Why Sports Super-Agent Rich Paul Is Thinking Bigger Than Player Contracts",
-          "url": "https://www.forbes.com/sites/sofiachierchio/2026/12/04/why-sports-super-agent-rich-paul-is-thinking-bigger-than-player-contracts/",
+          "id": "8e7259a87572bd8c",
+          "title": "NFL Week 13 DraftKings Main Slate Contrarian Plays, Best Stacks, Value",
+          "url": "https://www.forbes.com/sites/gladyslouisetyler/2026/12/05/nfl-week-13-draftkings-main-slate-contrarian-plays-best-stacks-value/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-04T17:48:36.000Z",
-          "summary": "Speaking at the inaugural Forbes SportsMoney event, the Klutch Sports Group founder explained why “the athlete is the new movie star” and why he sees European soccer as an attractive investment.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b12e94d1fec6f92459c219c/0x0.jpg?width=960&precrop=2347%2C1321%2Cx0%2Cy84"
+          "publishedAt": "2026-12-05T16:09:25.000Z",
+          "summary": "DraftKings main slate Week 13, top stacks, value plays, best contrarian stack amid weather concerns and injuries. It's right here. Top plays, value plays and contrarian.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b143397993785da6fa3ec99/0x0.jpg"
         },
         {
-          "id": "468860a40f04eab6",
-          "title": "Major Tech Stocks Tumble Amid Nvidia Filing Delay And Poor Jobs Report",
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/",
+          "id": "bcb3bb4a842f9538",
+          "title": "Tom Holland’s MCU Spider-Man May Merge With ‘Spider-Verse’ Miles Morales",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/05/tom-hollands-mcu-spider-man-may-merge-with-spider-verse-miles-morales/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-04T17:43:38.000Z",
-          "summary": "The November jobs report showed an unexpected drop of 6,000 nonfarm payrolls.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b12fba2c4921f2bb08400ee/0x0.jpg?width=960&precrop=3591%2C2395%2Cx0%2Cy0"
+          "publishedAt": "2026-12-05T15:41:49.000Z",
+          "summary": "Two Spider-Men may collide soon, according to a teaser trailer from 'Spider-Man: Beyond the Spider-Verse' which could indicate its Miles is heading to the MCU.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b142e47108dcc3ca9a610db/0x0.jpg?width=960"
         },
         {
-          "id": "cebea5a96c302c34",
-          "title": "Second New York Child Dies Of Measles As 2026 Outbreaks Continue",
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/second-new-york-child-dies-of-measles-as-2026-outbreaks-continue/",
+          "id": "87d57c59dfdd81d2",
+          "title": "Whom Do You Trust About China? Jensen Huang, Or Pundits & Politicians?",
+          "url": "https://www.forbes.com/sites/johntamny/2026/12/05/whom-do-you-trust-about-china-jensen-huang-or-pundits--politicians/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-04T17:35:21.000Z",
-          "summary": "The death was recorded in Seneca County in the Finger Lakes region.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b12f964c610a8f56e8b4583/0x0.jpg?width=960&precrop=1854%2C1236%2Cx0%2Cy0"
+          "publishedAt": "2026-12-05T15:30:26.000Z",
+          "summary": "The most important editorial page in the world's disdain for China has blinded it to truths it’s long conveyed to readers on matters of trade unrelated to China.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b1429d6037845bb84cfec70/0x0.jpg"
         }
       ]
     },
@@ -556,54 +556,54 @@
       "label": "Fashion — Men",
       "articles": [
         {
-          "id": "ad263199b7be374e",
-          "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
-          "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
+          "id": "0890b897da553f9b",
+          "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
+          "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-04T17:00:31.000Z",
-          "summary": "Summary Madhappy and Parachute launch \"Madhappy Sleep,\" marking Madhappy’s first home collection.Features whipstitched brushed cotton bedding, Linen Tencel robes, checkered Turkish towels, and…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fmadhappy-parachute-capsule-collabortion-collection-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-05T10:00:13.000Z",
+          "summary": "Name: Free the Youth x Air Jordan 3 RetroColorway: Multi-colorSKU: IU0737-001MSRP: $225 USDRelease Date: January 22, 2027Where to Buy: Free the Youth, Nike SNKRS appFresh off its previous Air Jordan…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F05%2Ffree-the-youth-x-air-jordan-3-retro-iu0737-001-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "5b61e0f805de0f22",
-          "title": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room",
-          "url": "https://hypebeast.com/2026/12/es-devlin-soho-house-greek-street-london",
+          "id": "61796506052d9f49",
+          "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
+          "url": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-04T16:45:08.000Z",
-          "summary": "Summary Es Devlin has created an installation inside London's Soho House Greek Street outpostNamed \"The Edible Artist\", the project takes over four dining rooms, responding to the existing interior…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fes-devlin-soho-house-greek-street-london-0.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-05T08:00:27.000Z",
+          "summary": "Summary Srixon and MANORS have joined forces for \"The Lost Swing,\" a collaborative release uniting high-performance golf equipment with lifestyle apparelThe lineup features custom ZXi5+ irons bearing…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F05%2Fsrixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "2dceda43c2b9c990",
-          "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
-          "url": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
+          "id": "2d5d0145b48a01b0",
+          "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
+          "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-04T15:12:58.000Z",
-          "summary": "With the Formula 1 season drawing to a close, Reebok invited Pierre Gasly to its Dubai Hills Mall store for an exclusive community event that celebrated far more than just his achievements on the…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Freebok-pierre-gasly-dubai-event-recap-0.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-05T06:00:24.000Z",
+          "summary": "Name: Nike Hypervenom Phantom RGN “Volt Glow”Colorway: Volt Glow/BlackSKU: IX0123-700MSRP: $300 USDRelease Date: December 2026Nike is reportedly lining up a \"Volt Glow\" edition of the Hypervenom…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2FtwNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "944570d25326efcc",
-          "title": "All the Gifts I Want (and Want to Gift) from Mr Porter",
-          "url": "https://www.esquire.com/style/mens-fashion/a74558711/best-mr-porter-gifts/",
-          "source": "Style",
-          "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-12-04T15:03:19.000Z",
-          "summary": "This is how you surprise the man who has everything.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/b98a2fc8-0467-4997-8bc0-122c9e2a2702.jpg"
-        },
-        {
-          "id": "e5f52a821ee97d82",
-          "title": "JLR Returns to the 2027 Dakar Rally With a Battle-Tested Defender D7X-R",
-          "url": "https://hypebeast.com/2026/12/jaguar-land-rover-defender-d7x-r-2027-dakar-rally-info",
+          "id": "d73710844ea03828",
+          "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
+          "url": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-04T10:05:48.000Z",
-          "summary": "Summary JLR returns for the 2027 Dakar Rally to defend its Stock class title with the Defender D7X-R.The twelve-stage route runs from Portugal into Morocco and Western Sahara from January 9 to 23.The…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fjaguar-land-rover-defender-d7x-r-2027-dakar-rally-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-05T04:00:46.000Z",
+          "summary": "Summary WIND AND SEA has unveiled an eight-piece collection themed around 'The Mandalorian and Grogu'The lineup covers headwear, T-shirts, a long-sleeve, a crewneck, a hoodie and a blanket credited…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fftstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
+        },
+        {
+          "id": "96a34f3fa7ec4560",
+          "title": "Paul Altieri Opens His Vault in New Book, ‘NOT FOR SALE’",
+          "url": "https://hypebeast.com/2026/12/paul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info",
+          "source": "Hypebeast",
+          "sourceUrl": "https://hypebeast.com",
+          "publishedAt": "2026-12-05T02:00:31.000Z",
+          "summary": "Summary Bob's Watches CEO Paul Altieri unveiled NOT FOR SALE, a 368-page vintage Rolex book.It documents 134 personal watches, including rare Daytonas and Submariners, with owner stories.Printed in…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fpaul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
         }
       ]
     },
@@ -611,54 +611,54 @@
       "label": "Architecture",
       "articles": [
         {
-          "id": "3e70e1b89d61d39d",
-          "title": "Objects of Common Interest places sculptural \"phenomena\" in Miami Design District",
-          "url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
+          "id": "fb5e886ac2202500",
+          "title": "Ian Schrager opens \"anti-design\" Public West Hollywood hotel",
+          "url": "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel/",
           "source": "Dezeen",
           "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-12-04T18:00:00.000Z",
-          "summary": "Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission for the city's art week. The post Objects of Common Interest places…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg"
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "summary": "The latest hotel by hospitality legend Ian Schrager has opened in Los Angeles, offering a “rebellious” experience where guest rooms are mini-theatres and the rooftop forms a huge private park. The…",
+          "image": "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager-company_dezeen_sq1-1024x1024.jpg"
         },
         {
-          "id": "b0fc00c8da4c362e",
-          "title": "Dean Martin at Home: 10 Photos of the King of Cool in His Rat Pack Heyday",
-          "url": "https://www.architecturaldigest.com/story/dean-martin-at-home-photos",
+          "id": "b5681328e29510ac",
+          "title": "AD’s 12 Days of Gifting",
+          "url": "https://www.architecturaldigest.com/story/ad-12-days-of-gifting",
           "source": "Architectural Digest",
           "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-12-04T17:59:31.000Z",
-          "summary": "The “Let It Snow” crooner’s smooth baritone made him an icon, but at home with his kids he was a big softie: “We would sit with him and snuggle on the couch after dinner”",
-          "image": "https://media.architecturaldigest.com/photos/6b12e508b61aef439433076b/master/pass/PBDDEMA_EC123.jpg"
+          "publishedAt": "2026-12-05T14:00:00.000Z",
+          "summary": "Count down to the holidays with our curated gifting advent calendar",
+          "image": "https://media.architecturaldigest.com/photos/6b131373688da5f79c6c43d9/master/pass/AD_ADVENT_DAY05.jpg"
         },
         {
-          "id": "6a0ca71fac06f43e",
-          "title": "7 Best Shower Curtains for Cohesive Bathroom Design (2026)",
-          "url": "https://www.architecturaldigest.com/story/best-shower-curtains",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-12-04T16:13:57.000Z",
-          "summary": "Think of them more like stylish textiles that clothe your bathtub",
-          "image": "https://media.architecturaldigest.com/clips/6b11e3e11fe7ee5b06ae83d9/master/pass/L8_1.mp4"
+          "id": "8763bd9cc915b966",
+          "title": "CL Residence / Jaime Arena",
+          "url": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+          "source": "ArchDaily Global",
+          "sourceUrl": "https://archdaily.com",
+          "publishedAt": "2026-12-05T11:00:00.000Z",
+          "summary": "Set on a plot of more than 2,500 m² where nature and the surrounding landscape lay down the rules, CL Residence stands as an aesthetic bridge between Mexico and Madrid.",
+          "image": "https://images.adsttc.com/media/images/6af3/3b32/eabd/2a00/0192/bffb/newsletter/L27_003.jpg?1794325323"
         },
         {
-          "id": "8b1e7a7a2f3c805c",
-          "title": "Iris van Herpen creates sculpture informed by phytoplankton for Maison Perrier-Jouët at Design Miami",
-          "url": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/",
+          "id": "94af98168ac628aa",
+          "title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
+          "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
           "source": "Dezeen",
           "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-12-04T16:00:00.000Z",
-          "summary": "Dutch fashion designer Iris van Herpen has partnered with Champagne house Maison Perrier-Jouët to present an aerial sculpture based on ocean-dwelling phytoplankton blooms, as seen in this exclusive…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/12/sq_1-1024x1024.jpg"
+          "publishedAt": "2026-12-05T11:00:00.000Z",
+          "summary": "The Kai Water Culture House, a pyramidal bathhouse by Japanese studio Kengo Kuma & Associates, has reached completion on Copenhagen’s waterfront. Sat on a corner plot on the city’s artificial island…",
+          "image": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_sq_6-1024x1024.jpg"
         },
         {
-          "id": "e4ba90862f68970a",
-          "title": "Nine illuminating lighting designs on Dezeen Showroom",
-          "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
-          "source": "Dezeen",
-          "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-12-04T14:00:00.000Z",
-          "summary": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section. Dezeen Showroom publishes many different varieties of…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/11/marset-fragile-lighting-showroom_dezeen_2364_col_0-1024x1024.jpg"
+          "id": "202d0445a6bb5517",
+          "title": "Villa Argentina / 3LHD",
+          "url": "https://www.archdaily.com/1188644/villa-argentina-3lhd",
+          "source": "ArchDaily Global",
+          "sourceUrl": "https://archdaily.com",
+          "publishedAt": "2026-12-05T10:00:00.000Z",
+          "summary": "The reconstruction of Villa Argentina is based on preserving the architectural and cultural identity of one of Dubrovnik's most significant hotel complexes while adapting it to contemporary…",
+          "image": "https://images.adsttc.com/media/images/6af7/cf6a/eabd/2a00/0192/f1e7/newsletter/18.jpg?1794625488"
         }
       ]
     }
