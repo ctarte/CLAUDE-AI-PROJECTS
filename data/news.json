@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-28T20:31:01.925Z",
+  "generatedAt": "2026-12-29T17:39:06.442Z",
   "isSample": false,
   "categories": {
     "world": {
       "label": "World",
       "articles": [
         {
-          "id": "4a29f4e016f58d9a",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "id": "4bd7ddb8203db449",
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "sourceUrl": "https://feeds.bbci.co.uk",
-          "publishedAt": "2026-12-28T20:28:25.000Z",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+          "publishedAt": "2026-12-29T17:09:57.000Z",
+          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg"
         },
         {
-          "id": "1ac47531d6bd1d99",
-          "title": "Experts say US strike on Cuba violates domestic and international law",
-          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+          "id": "1c55725bc71b3f09",
+          "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-12-28T20:02:11.000Z",
-          "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+          "publishedAt": "2026-12-29T16:47:17.000Z",
+          "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
           "image": null
         },
         {
-          "id": "317fe3b1a0137f5e",
-          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+          "id": "a66a5a6d03104376",
+          "title": "Russian attack on Ukraine kills three people",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-12-28T19:57:42.000Z",
-          "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+          "publishedAt": "2026-12-29T16:44:59.000Z",
+          "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
           "image": null
         },
         {
-          "id": "26575ccf6ac0f9c0",
-          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-          "source": "NPR Topics: World",
-          "sourceUrl": "https://feeds.npr.org",
-          "publishedAt": "2026-12-28T19:34:09.000Z",
-          "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg"
+          "id": "2a081269bacb5c02",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "sourceUrl": "https://feeds.bbci.co.uk",
+          "publishedAt": "2026-12-29T16:44:33.000Z",
+          "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "id": "7ca1a42eb681430b",
-          "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-          "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+          "id": "7200abb83dc83198",
+          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "sourceUrl": "https://aljazeera.com",
-          "publishedAt": "2026-12-28T18:41:07.000Z",
-          "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+          "publishedAt": "2026-12-29T16:39:01.000Z",
+          "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
           "image": null
         }
       ]
@@ -61,54 +61,54 @@
       "label": "Crypto",
       "articles": [
         {
-          "id": "0a970fe9676ab847",
-          "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-          "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "id": "9c305eca7fe548e8",
+          "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+          "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+          "source": "Decrypt",
+          "sourceUrl": "https://decrypt.co",
+          "publishedAt": "2026-12-29T17:30:20.000Z",
+          "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png"
+        },
+        {
+          "id": "4e060dee27e411b4",
+          "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+          "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source": "Cointelegraph.com News",
           "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-12-28T19:40:06.000Z",
-          "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png"
+          "publishedAt": "2026-12-29T16:52:31.000Z",
+          "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp"
         },
         {
-          "id": "28975112910dd342",
-          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "id": "f7a1407be044377f",
+          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+          "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+          "source": "Decrypt",
+          "sourceUrl": "https://decrypt.co",
+          "publishedAt": "2026-12-29T16:34:37.000Z",
+          "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg"
+        },
+        {
+          "id": "a99b5c841665105b",
+          "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+          "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+          "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "sourceUrl": "https://coindesk.com",
+          "publishedAt": "2026-12-29T15:36:05.000Z",
+          "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/4194d43220448d79587beee0fb55642b52881a6b-2352x1200.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        },
+        {
+          "id": "4967549aa5471eea",
+          "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+          "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source": "Cointelegraph.com News",
           "sourceUrl": "https://cointelegraph.com",
-          "publishedAt": "2026-12-28T19:17:10.000Z",
-          "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
-        },
-        {
-          "id": "a7ba8a4f4ac48cb7",
-          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-12-28T18:56:30.000Z",
-          "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows…",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png"
-        },
-        {
-          "id": "4dd222331af8fc3b",
-          "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-          "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-12-28T17:50:47.000Z",
-          "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Trump-decrypt-style-02-gID_7.png"
-        },
-        {
-          "id": "9acafdd757bd30e7",
-          "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-          "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-          "source": "Decrypt",
-          "sourceUrl": "https://decrypt.co",
-          "publishedAt": "2026-12-28T16:58:01.000Z",
-          "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
-          "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/mt-gox-bitcoin-decrypt-style-gID_7.jpg"
+          "publishedAt": "2026-12-29T15:00:00.000Z",
+          "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
         }
       ]
     },
@@ -171,54 +171,54 @@
       "label": "Politics",
       "articles": [
         {
-          "id": "22c099f8faf2f3e8",
-          "title": "GOP senator demands hearings on Cuba strikes immediately after recess",
-          "url": "https://thehill.com/homenews/senate/6304830-young-calls-cuba-strike-hearings/",
+          "id": "263b8b379edafa77",
+          "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN Security Council emergency meeting",
+          "url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-28T20:16:25.000Z",
-          "summary": "Sen. Todd Young (R-Ind.) on Monday pressed for immediate hearings on the recent strikes against Cuba. “I support the goal of deterring the growing influence of our adversaries in Cuba and other areas…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/06/youngtodd_061626gn01_w.jpg?w=900"
+          "publishedAt": "2026-12-29T17:30:03.000Z",
+          "summary": "Mike Waltz, the U.S. ambassador to the United Nations, firmly backed President Trump's strikes on Cuba at a U.N. Security Council emergency meeting Tuesday. “President Trump did his duty. He did his…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26363593997932-e1798562240197.jpg?w=900"
         },
         {
-          "id": "74f64dfa963b61cc",
-          "title": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron",
-          "url": "https://thehill.com/homenews/administration/6304833-trump-cuba-strikes-criticism/",
+          "id": "9565dc83a27e6f91",
+          "title": "Democrats demand halt to any future military action in Cuba",
+          "url": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-28T20:10:10.000Z",
-          "summary": "President Trump is facing criticism from both sides of the political spectrum in France for his overnight strikes on Cuba, with both French President Emmanuel Macron and right-wing candidate Marine…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2025/10/68e4f2e15355c7.05091546-e1798488568906.jpeg?w=900"
+          "publishedAt": "2026-12-29T17:07:14.000Z",
+          "summary": "More than a dozen Senate Democrats sent a letter Tuesday to President Trump demanding a halt on any further military action in Cuba, following the U.S. strike on the island nation Monday. “We write…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26363488608109-e1798557216225.jpg?w=900"
         },
         {
-          "id": "df7ccce1c690d213",
-          "title": "Democratic senators press Lutnick over TikTok settlement funds",
-          "url": "https://thehill.com/homenews/senate/6304761-democrats-press-lutnick-tiktok-settlement-funds/",
+          "id": "924930602b483cc7",
+          "title": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
+          "url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-28T19:54:44.000Z",
-          "summary": "Top Democrats on the Senate Appropriations Committee are pressing Commerce Secretary Howard Lutnick over his agency’s role in directing funds from a TikTok settlement to several construction projects…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2024/12/vanhollenchris_murraypatty_121224gn01_w.jpg?w=900"
+          "publishedAt": "2026-12-29T17:03:26.000Z",
+          "summary": "Most Americans oppose U.S. airstrikes on Cuban weapons facilities, a new poll found, showing voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26363131182782-e1798557252601.jpg?w=900"
         },
         {
-          "id": "2c61976889b3d2f1",
-          "title": "Republican warns Cuba could spur Democratic push to 'Defund the Military'",
-          "url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
+          "id": "7b61204fb82bf1c7",
+          "title": "Bessent, citing Musk's deposits, says 4 million more Trump Accounts claimed",
+          "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-28T19:16:59.000Z",
-          "summary": "President Trump’s decision to authorize U.S. strikes on Cuba is raising concerns among Republicans about the prospect of another war and what it could mean for the administration’s defense agenda…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2025/12/harriganpat_042925gn01_w.jpg?w=900"
+          "publishedAt": "2026-12-29T17:02:35.000Z",
+          "summary": "Treasury Secretary Scott Bessent said Monday that parents have claimed an additional 4 million Trump Accounts, the Trump administration’s new investment accounts for children. Bessent also praised…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26324664940753-e1795199781580.jpg?w=900"
         },
         {
-          "id": "87e7d8aab8031def",
-          "title": "Live updates: Trump defends Cuba attack as Democrats vow action",
-          "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
+          "id": "8b2d7ea0c373bf31",
+          "title": "Trump blames Democratic attacks for failure to reach Iran deal",
+          "url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
           "source": "TheHill.com Just In",
           "sourceUrl": "https://thehill.com",
-          "publishedAt": "2026-12-28T18:48:00.000Z",
-          "summary": "The U.S. military struck Cuba overnight following months of tensions between the two countries. President Trump, who announced the strike on a military facility and naval shipyard in the Port of…",
-          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpcuba.jpg?w=900"
+          "publishedAt": "2026-12-29T16:22:36.000Z",
+          "summary": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a…",
+          "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362609180485-e1798560635760.jpg?w=900"
         }
       ]
     },
@@ -226,53 +226,53 @@
       "label": "AI",
       "articles": [
         {
-          "id": "acff034bb9eeb327",
-          "title": "This invisible light could make indoor air safer",
-          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "id": "7bb400675315a8e5",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-29T16:05:00.000Z",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "image": null
+        },
+        {
+          "id": "bb7cf6f444d239b9",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "source": "AI News & Artificial Intelligence",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-29T15:45:00.000Z",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors…",
+          "image": null
+        },
+        {
+          "id": "f7fab74bd7a1f1f6",
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "source": "MIT Technology Review",
           "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-12-28T10:00:00.000Z",
-          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation…",
-          "image": null
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty…",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840"
         },
         {
-          "id": "159ea79d88668009",
-          "title": "What’s next in space for 2027",
-          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "id": "4578982f5daab0aa",
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
           "source": "MIT Technology Review",
           "sourceUrl": "https://technologyreview.com",
-          "publishedAt": "2026-12-28T10:00:00.000Z",
-          "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a…",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840"
-        },
-        {
-          "id": "9c96e181c4914d1d",
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "source": "AI News & Artificial Intelligence",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-27T22:15:00.000Z",
-          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were…",
           "image": null
         },
         {
-          "id": "8e170930ce66db74",
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "id": "a5afb46d3620af15",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "source": "AI News & Artificial Intelligence",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-27T19:32:22.000Z",
-          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-          "image": null
-        },
-        {
-          "id": "27efa4f483e1f51d",
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "source": "AI News & Artificial Intelligence",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-27T17:00:00.000Z",
-          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "publishedAt": "2026-12-28T22:30:28.000Z",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
           "image": null
         }
       ]
@@ -336,60 +336,90 @@
       "label": "Stock Market",
       "articles": [
         {
-          "id": "2678246585bed59c",
-          "title": "Dollar climbs on chip curbs, Cuba strikes",
-          "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
-          "source": "All News",
-          "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-28T20:18:41.000Z",
-          "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR03I_L.jpg"
+          "id": "b53704957f5cb295",
+          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+          "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+          "source": "MarketWatch.com",
+          "sourceUrl": "https://feeds.content.dowjones.io",
+          "publishedAt": "2026-12-29T17:30:00.000Z",
+          "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+          "image": "https://images.mktw.net/im-88436405"
         },
         {
-          "id": "86465b1f4997292a",
-          "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
-          "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
-          "source": "All News",
-          "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-28T20:18:24.000Z",
-          "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR18E_L.jpg"
+          "id": "8ee65c6c458452ce",
+          "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+          "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+          "source": "MarketWatch.com",
+          "sourceUrl": "https://feeds.content.dowjones.io",
+          "publishedAt": "2026-12-29T17:26:00.000Z",
+          "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
+          "image": "https://images.mktw.net/im-22117393"
         },
         {
-          "id": "bc42afcc6499d144",
-          "title": "China’s JD in talks to buy minority stake in Brazil’s Magazine Luiza, Valor reports",
-          "url": "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
+          "id": "b9aa02cd2cde1d7c",
+          "title": "Investors Circle Highlights Goldco’s Retirement Survey Findings: 28% of Savers Over 45 Hold More Cash",
+          "url": "https://www.investing.com/news/company-news/investors-circle-highlights-goldcos-retirement-survey-findings-28-of-savers-over-45-hold-more-cash-5106336",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-28T20:12:20.000Z",
+          "publishedAt": "2026-12-29T17:25:49.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR1JS_L.jpg"
+          "image": "https://content-media.investing.com/news/LYNXMPEB0P0G3_M.jpg"
         },
         {
-          "id": "81e5a1dbbaf3bdd7",
-          "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-          "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+          "id": "98b31887c5878bdd",
+          "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+          "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-28T20:06:20.000Z",
+          "publishedAt": "2026-12-29T17:24:20.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR01X_L.jpg"
+          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS14K_L.jpg"
         },
         {
-          "id": "e56eb09a19696931",
-          "title": "U.S. strikes military targets in Havana amid hemispheric push, Jefferies comments",
-          "url": "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021",
+          "id": "96df2c2e083a9af6",
+          "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
           "source": "All News",
           "sourceUrl": "https://investing.com",
-          "publishedAt": "2026-12-28T19:59:09.000Z",
+          "publishedAt": "2026-12-29T17:18:44.000Z",
           "summary": "",
-          "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
+          "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS0JI_L.jpg"
         }
       ]
     },
     "marketing": {
       "label": "Marketing",
       "articles": [
+        {
+          "id": "83021f1dc08757bb",
+          "title": "Sweetgreen steps up customization with celeb-backed marketing",
+          "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+          "source": "Marketing Dive",
+          "sourceUrl": "https://marketingdive.com",
+          "publishedAt": "2026-12-29T14:00:00.000Z",
+          "summary": "Tie-ups with Tinashe and Law Roach are an opportunity to broaden awareness with younger audiences, says Chief Commercial Officer Zipporah Allen.",
+          "image": "https://imgproxy.divecdn.com/s9yIyFRFaRnzoTUecNJPBaBegllMl1CsnX4g6cEevps/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNlNHX1BSX0NZTy0xLTcuanBn.webp"
+        },
+        {
+          "id": "d6bd2396855af919",
+          "title": "How audience segmentation improves campaign results",
+          "url": "https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance",
+          "source": "Marketing",
+          "sourceUrl": "https://blog.hubspot.com",
+          "publishedAt": "2026-12-29T13:30:01.000Z",
+          "summary": "Audience segmentation improves campaign performance by grouping contacts who share traits or behaviors, so that each group receives a message, offer, and timing tailored to its needs. Better audience…",
+          "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
+        },
+        {
+          "id": "ed363dc207895b8f",
+          "title": "AI traffic attribution: How to measure what analytics miss",
+          "url": "https://blog.hubspot.com/marketing/ai-traffic-attribution",
+          "source": "Marketing",
+          "sourceUrl": "https://blog.hubspot.com",
+          "publishedAt": "2026-12-29T13:30:01.000Z",
+          "summary": "AI traffic attribution is a reporting trap for marketers. Across 97 B2B and lead-generation websites, just 0.5% of 28.9 million sessions had an identifiable AI source in Orbit Media’s 2026 AI…",
+          "image": "https://no-cache.hubspot.com/cta/default/53/9dd5e54b-fbef-4dd0-bc44-1689feb1ea18.png"
+        },
         {
           "id": "6729c3d2bb5766bd",
           "title": "How to build AI agents without coding",
@@ -409,36 +439,6 @@
           "publishedAt": "2026-12-28T13:50:01.000Z",
           "summary": "Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed.",
           "image": "https://no-cache.hubspot.com/cta/default/53/4d91cc7a-0d35-48ce-89af-31794c494de9.png"
-        },
-        {
-          "id": "b538440c328fe72b",
-          "title": "How campaign management improves marketing ROI",
-          "url": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
-          "source": "Marketing",
-          "sourceUrl": "https://blog.hubspot.com",
-          "publishedAt": "2026-12-24T01:35:02.000Z",
-          "summary": "When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to…",
-          "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
-        },
-        {
-          "id": "4f834d26e2c88c82",
-          "title": "Streamline marketing operations workflows in HubSpot",
-          "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
-          "source": "Marketing",
-          "sourceUrl": "https://blog.hubspot.com",
-          "publishedAt": "2026-12-24T01:15:01.000Z",
-          "summary": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context…",
-          "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
-        },
-        {
-          "id": "1d83fa6dd98ed397",
-          "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
-          "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
-          "source": "Marketing Dive",
-          "sourceUrl": "https://marketingdive.com",
-          "publishedAt": "2026-12-23T13:00:00.000Z",
-          "summary": "Former Cava executive Nitya Madhavan arrives at a pivotal moment for the bakery chain, which has faced store closures and layoffs.",
-          "image": "https://imgproxy.divecdn.com/ccmadjZzRLZS7156GYfkXESwWE0-D89LNabTCdjJI9I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jcnVtYmwuanBn.webp"
         }
       ]
     },
@@ -446,54 +446,54 @@
       "label": "Technology",
       "articles": [
         {
-          "id": "2b84cdcda1772ba0",
-          "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-          "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-28T19:41:10.000Z",
-          "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-          "image": null
-        },
-        {
-          "id": "e8592df635a006d2",
-          "title": "Scientists turned fish cells into lasers",
-          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-28T19:35:02.000Z",
-          "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
-        },
-        {
-          "id": "0f71c03a31909ce3",
-          "title": "How Hinge is courting an AI-wary Gen Z",
-          "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-28T19:08:14.000Z",
-          "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up…",
-          "image": null
-        },
-        {
-          "id": "ffca1c17f5011f42",
-          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "id": "82d1f36800bd9521",
+          "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+          "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
           "source": "The Verge",
           "sourceUrl": "https://theverge.com",
-          "publishedAt": "2026-12-28T17:16:06.000Z",
-          "summary": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for…",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+          "publishedAt": "2026-12-29T16:30:00.000Z",
+          "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you…",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
         },
         {
-          "id": "3050ecd79738a141",
-          "title": "Why zombie-ant corpses linger longer",
-          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "source": "Ars Technica",
-          "sourceUrl": "https://feeds.arstechnica.com",
-          "publishedAt": "2026-12-28T17:05:07.000Z",
-          "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
+          "id": "7499833cc40e0b6b",
+          "title": "Why nuclear startups are supersizing their small modular reactors",
+          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-29T16:17:00.000Z",
+          "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power…",
+          "image": null
+        },
+        {
+          "id": "7bb400675315a8e5",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-29T16:05:00.000Z",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "image": null
+        },
+        {
+          "id": "9b6ce95c127bad81",
+          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+          "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "source": "The Verge",
+          "sourceUrl": "https://theverge.com",
+          "publishedAt": "2026-12-29T16:04:50.000Z",
+          "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't…",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "id": "7a0259484ca0b054",
+          "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note…",
+          "image": null
         }
       ]
     },
@@ -501,54 +501,54 @@
       "label": "Business",
       "articles": [
         {
-          "id": "a8a85b11dce570c2",
-          "title": "Djokovic Dominates World No. 1 Zverev, Will Play For $6M Prize in Six Kings Slam Final",
-          "url": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/",
+          "id": "016fb08c58d8e69c",
+          "title": "Anthropic Shuts Down Claude Tracking Tool After Users Cancel Subscriptions",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-28T20:27:11.000Z",
-          "summary": "Djokovic, who has career on-court earnings of $197,006,276, holds a 10-1 edge on Musetti in ATP matches.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b32b79ff533727671a226e4/0x0.jpg"
+          "publishedAt": "2026-12-29T16:33:16.000Z",
+          "summary": "Anthropic has admitted to secretly running an anti-fraud code that allowed it to access data points from users’ personal computers.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6aff24d4a4f0cbf11be4c1d8/0x0.jpg?width=960"
         },
         {
-          "id": "abf4a04c210b3b59",
-          "title": "‘Spider-Man: Brand New Day’ Extended Cut New On Netflix This Week After Short Theatrical Run",
-          "url": "https://www.forbes.com/sites/timlammers/2026/12/28/spider-man-brand-new-day-extended-cut-new-on-netflix-this-week-after-short-theatrical-run/",
+          "id": "e4e022a551254756",
+          "title": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress",
+          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-28T20:26:37.000Z",
-          "summary": "The extended cut of the summer blockbuster \"Spider-Man: Brand New Day,\" starring Tom Holland, Zendaya and Sadie Sink, is coming soon to Netflix.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b32c556b16bb97d90be4896/0x0.jpg?width=960&precrop=1376%2C773%2Cx270%2Cy0"
+          "publishedAt": "2026-12-29T16:23:08.000Z",
+          "summary": "The hearing will take place Feb. 9.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b33ddb5e71a70d05b5bc772/0x0.jpg?width=960&precrop=4436%2C2493%2Cx0%2Cy325"
         },
         {
-          "id": "fcd4b4cf3c5ead3c",
-          "title": "Trump Claims Cuba Attacks Were ‘Very Popular’ As He Defends Strikes On Havana Military Facilities",
-          "url": "https://www.forbes.com/sites/conormurray/2026/12/28/trump-claims-cuba-attacks-were-very-popular-as-he-defends-strikes-on-havana-military-facilities/",
+          "id": "04026b9f12428a5a",
+          "title": "‘The Hunger Games,’ ‘Ebenezer,’ ‘Focker In-Law’ And More Hit Streaming Just In Time For New Year’s",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/the-hunger-games-ebenezer-focker-in-law-and-more-hit-streaming-just-in-time-for-new-years/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-28T20:13:05.000Z",
-          "summary": "President Donald Trump said his strikes on Cuba were “very popular” in the United States, as he defends the attacks as a necessary measure against what he called a growing weapons arsenal in the…",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b3280336ee47025f36d6de2/0x0.jpg?width=960&precrop=2021%2C1138%2Cx52%2Cy62"
+          "publishedAt": "2026-12-29T16:20:42.000Z",
+          "summary": "Some of the fall’s biggest theatrical releases have arrived on digital just in time for New Year’s. Here’s how to watch the “Hunger Games” prequel, “Ebenezer,” “Focker In-Law” and “Digger” at home.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b33db007417b3cb351d0017/0x0.jpg?width=960&precrop=900%2C600%2Cx0%2Cy0"
         },
         {
-          "id": "643a7c0513b582d3",
-          "title": "Mud To Magnets? Japan Bets On Rare Earth Sludge",
-          "url": "https://www.forbes.com/sites/josephhammond/2026/12/28/mud-to-magnets-japan-bets-on-rare-earth-sludge/",
+          "id": "ab90b968d5bdd2d1",
+          "title": "Will Elizabeth Holmes’ Conviction Be Thrown Out? What To Know As Judge Holds Hearing Today",
+          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/will-elizabeth-holmes-conviction-be-thrown-out-what-to-know-as-judge-holds-hearing-today/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-28T18:54:43.000Z",
-          "summary": "Japan plans to spend $2.3 billion to recover rare earths from Pacific mud near Minamitorishima, testing whether deep-sea mining can cut its reliance on China.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b32af7d4c520879871c1b4c/0x0.jpg"
+          "publishedAt": "2026-12-29T16:17:50.000Z",
+          "summary": "Holmes claims the government suppressed evidence at trial that could have proved she’s innocent.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b33d9b07c3c4c88f715e8e6/0x0.jpg?width=960&precrop=2300%2C1294%2Cx0%2Cy46"
         },
         {
-          "id": "4d742e18192a82db",
-          "title": "The Only Real Way To Deter A War In Space",
-          "url": "https://www.forbes.com/sites/charlesbeames/2026/12/28/the-only-real-way-to-deter-a-war-in-space/",
+          "id": "d772d6d7f12eb6a2",
+          "title": "Joe Russo Reveals A Big Offscreen Tony Stark ‘Avengers: Doomsday’ Connection",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/29/joe-russo-reveals-a-big-offscreen-tony-stark-avengers-doomsday-connection/",
           "source": "Forbes",
           "sourceUrl": "https://forbes.com",
-          "publishedAt": "2026-12-28T18:54:21.000Z",
-          "summary": "Enduring American space power will come not from any single weapons system or government program, but from resilient infrastructure and an inexhaustible industrial base.",
-          "image": "https://imageio.forbes.com/specials-images/imageserve/6b32abfb74467c85074304e9/0x0.jpg?width=960&precrop=1000%2C548%2Cx0%2Cy0"
+          "publishedAt": "2026-12-29T16:08:48.000Z",
+          "summary": "Once again, Joe Russo is at it, talking about big things we never saw in 'Avengers: Doomsday,' this time regarding a big connection between Doom and Stark.",
+          "image": "https://imageio.forbes.com/specials-images/imageserve/6b22bd2c62f7a41008e74c88/0x0.jpg?width=960&precrop=2578%2C1449%2Cx431%2Cy0"
         }
       ]
     },
@@ -556,54 +556,54 @@
       "label": "Fashion — Men",
       "articles": [
         {
-          "id": "e7528f7978dc0370",
-          "title": "Lewis Hamilton, Lenny Kravitz, and 40 More Watch Lovers on the Best Models They Wore in 2026",
-          "url": "https://www.esquire.com/style/mens-accessories/a74804304/best-watches-of-2026-collectors/",
+          "id": "8bb713cf69f94671",
+          "title": "A Donegal Sweater Is the Knitwear You Need This Winter",
+          "url": "https://www.esquire.com/style/a74712441/donegal-sweaters/",
           "source": "Style",
           "sourceUrl": "https://esquire.com",
-          "publishedAt": "2026-12-28T17:46:30.000Z",
-          "summary": "From a vintage Rolex Daytona to an affordable Ikepod, collectors, watchmakers and famous faces reveal the timepieces that made an impression this year.",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/a2a16eb6-aade-42fe-9621-2fed2ce33870.jpg"
+          "publishedAt": "2026-12-29T16:31:55.000Z",
+          "summary": "We’re wearing fisherman knits all 2027.",
+          "image": "https://hips.hearstapps.com/hmg-prod/images/eceb075d-41b5-450b-8166-366aadd9507f.jpg"
         },
         {
-          "id": "7fb232ac0ce567c4",
-          "title": "‘Alien: Isolation’ Is Free To Keep on PC for 24 Hours",
-          "url": "https://hypebeast.com/2026/12/alien-isolation-free-epic-games-store-pc-december-2026",
+          "id": "4a2ae9747ef04f1b",
+          "title": "Isabel Marant Takes Back Creative Direction as Kim Bekker Exits",
+          "url": "https://hypebeast.com/2026/12/isabel-marant-kim-bekker-artistic-director-exit",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-28T16:46:37.000Z",
-          "summary": "Summary PC players can claim Alien: Isolation for free on the Epic Games Store until December 29 at 11 a.m. ETThe game stays in your library even if you install it later The Epic Games Store is…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Falien-isolation-epic-games-free-pc-00.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-29T15:47:30.000Z",
+          "summary": "Summary Kim Bekker is stepping down as artistic director of Isabel MarantMarant will oversee the design of the collections and the creative direction of her namesake house Isabel Marant is taking the…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fisabel-marant-creative-direction-2026-00.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "daa7042ebdda625a",
-          "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
-          "url": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
+          "id": "a11da4058ace19f8",
+          "title": "BAPE and mastermind JAPAN Tease an Eyewear Collection",
+          "url": "https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection-teaser",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-28T16:46:37.000Z",
-          "summary": "Summary The Air Jordan ’72 SP pairs a slim upper with a center seam and contrasting side panels“Legion Green,” “Gum Yellow” and “Black” are reportedly due January 15 at $145 USD each Name: Air Jordan…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fair-jordan-72-sp-legion-green-00.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-29T15:47:30.000Z",
+          "summary": "Summary BAPE and mastermind JAPAN have teased a new eyewear collectionThe first image shows a two-tone emblem on the arm of a glossy black frame The first look at BAPE and mastermind JAPAN’s new…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fbape-mastermind-eyewear-2026-00.jpg?w=800&cbr=1&q=90&fit=max"
         },
         {
-          "id": "891d9257e8b6bd97",
-          "title": "Maserati’s Trio of Liveries Put 100-Year Racing Heritage in the Spotlight",
-          "url": "https://hypebeast.com/2026/12/maserati-commemorative-anniversary-liveries-2026-info",
-          "source": "Hypebeast",
-          "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-28T15:00:21.000Z",
-          "summary": "To mark 100 years since its racing debut, when the Trident badge first appeared on a racing car at the 1926 Targa Florio, Maserati has been looking back at its most iconic automotive achievements…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fmaserati-commemorative-anniversary-liveries-2026-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+          "id": "6952b85a1a3a2797",
+          "title": "The 8 Best Colognes We Tried in 2026",
+          "url": "https://www.esquire.com/style/grooming/a74803491/best-new-colognes-of-2026/",
+          "source": "Style",
+          "sourceUrl": "https://esquire.com",
+          "publishedAt": "2026-12-29T14:11:52.000Z",
+          "summary": "Looking for a new scent? Try one of these new releases.",
+          "image": "https://hips.hearstapps.com/hmg-prod/images/83f6ef6f-f4c4-4d40-a8be-fadceaa1cf02.jpg"
         },
         {
-          "id": "9eb60193931d6634",
-          "title": "NEEDLES and BEAMS Rework the Tracksuit in orSlow Selvedge Denim",
-          "url": "https://hypebeast.com/2026/12/needles-orslow-beams-japan-denim-track-jacket-pant-release-info",
+          "id": "b56d4db716611b22",
+          "title": "Mark Lee: What’s your dream?",
+          "url": "https://hypebeast.com/2026/12/mark-lee-whats-your-dream",
           "source": "Hypebeast",
           "sourceUrl": "https://hypebeast.com",
-          "publishedAt": "2026-12-28T12:51:49.000Z",
-          "summary": "Summary NEEDLES and BEAMS swap the usual tricot for 10 oz. selvedge denim from orSlowBoth washes arrive January 2 at BEAMS JAPAN stores in Shinjuku, Shibuya and Kyoto The purple stripes give it away.…",
-          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fneedles-orslow-beams-denim-00.jpg?w=800&cbr=1&q=90&fit=max"
+          "publishedAt": "2026-12-29T12:30:54.000Z",
+          "summary": "Mark Lee:What’s your dream?Words byJisoo YoonPhotos bySungjae OhThe wind, the wish,and a windmill that turns.You can't see it, but it moves things. Mark Lee's studio album WINDMILL starts with the…",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fmark-lee-whats-your-dream-000.jpg?w=800&cbr=1&q=90&fit=max"
         }
       ]
     },
@@ -611,54 +611,54 @@
       "label": "Architecture",
       "articles": [
         {
-          "id": "dba90642c01a2028",
-          "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
-          "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+          "id": "8fad00bdc2483feb",
+          "title": "10 Best Wooden Bed Frames in 2026, Tested by AD",
+          "url": "https://www.architecturaldigest.com/story/best-wooden-bed-frames-reviewed",
+          "source": "Architectural Digest",
+          "sourceUrl": "https://architecturaldigest.com",
+          "publishedAt": "2026-12-29T15:15:00.000Z",
+          "summary": "Featuring no-frills platforms and modular options with storage",
+          "image": "https://media.architecturaldigest.com/photos/67ed6311377bc5b80ed69874/master/pass/0515-AD-MOTA04-01.jpg"
+        },
+        {
+          "id": "963a6da1b9e8f552",
+          "title": "8 Café Curtains for More Charming Bathrooms (2026)",
+          "url": "https://www.architecturaldigest.com/story/cafe-curtains-for-bathroom",
+          "source": "Architectural Digest",
+          "sourceUrl": "https://architecturaldigest.com",
+          "publishedAt": "2026-12-29T14:00:00.000Z",
+          "summary": "European design inspiration goes a long way, especially in the smallest room of your home",
+          "image": "https://media.architecturaldigest.com/photos/690286dea23f0483bb6b18cf/master/pass/240529_Insjon0407_WebRes.jpg"
+        },
+        {
+          "id": "2a11109e44b59179",
+          "title": "Dusapin & Associés Architectes unites stone farmhouse with oak extension in French countryside",
+          "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/",
           "source": "Dezeen",
           "sourceUrl": "https://dezeen.com",
-          "publishedAt": "2026-12-28T18:00:00.000Z",
-          "summary": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\". The post Pavillon models metal Quebec…",
-          "image": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg"
+          "publishedAt": "2026-12-29T11:00:00.000Z",
+          "summary": "French studio Dusapin & Associés Architectes has inserted an oak volume between two perpendicular farmhouse buildings to form this home in the countryside south of Paris. Originally built in 1930 to…",
+          "image": "https://static-2026.dezeen.com/uploads/2026/12/france-farmhouse-renovation-dusapin-associates-architectes-sq_dezeen_2364_col_0-1024x1024.jpg"
         },
         {
-          "id": "a44cd9dd85d40308",
-          "title": "Coleja House / António Cruz Lopes",
-          "url": "https://www.archdaily.com/1190734/coleja-house-antonio-cruz-lopes",
+          "id": "fed62c947a3fce98",
+          "title": "Erika and Willi’s Barn / Piertzovanis Toews",
+          "url": "https://www.archdaily.com/1021942/erika-and-willis-barn-piertzovanis-toews",
           "source": "ArchDaily Global",
           "sourceUrl": "https://archdaily.com",
-          "publishedAt": "2026-12-28T13:00:00.000Z",
-          "summary": "We embarked on a rehabilitation project in the remote village of Coleja, nestled in the heart of the Douro Wine Region. Thisunique place, accessible only by a winding road that takes us there and…",
-          "image": "https://images.adsttc.com/media/images/6b32/5aaf/70ad/ec54/dd7f/037f/newsletter/casa-coleja-antonio-cruz-lopes_33.jpg?1798462135"
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "summary": "Almost four years ago, we started an experiment. Erika and Willi had bought a barn, willing to carry out a major alteration by themselves. The financial means for the conversion were limited, as were…",
+          "image": "https://images.adsttc.com/media/images/66fe/960d/2684/7b7a/6d14/e571/newsletter/erika-and-willis-barn-piertzovanis-toews_20.jpg?1727960620"
         },
         {
-          "id": "f582b43592d66df9",
-          "title": "Frank Lloyd Wright’s Home Life in 11 Vintage Photos",
-          "url": "https://www.architecturaldigest.com/gallery/frank-lloyd-wrights-home-life",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-12-28T13:00:00.000Z",
-          "summary": "A veritable WFH pioneer, experience the legend’s life and career through historical images at Taliesin, Taliesin West, and more",
-          "image": "https://media.architecturaldigest.com/photos/6a1f3d02653d9152351ba269/master/pass/GettyImages-541072683.jpg"
-        },
-        {
-          "id": "84200ffc5d5d805a",
-          "title": "Highbank Residence / Bohlin Cywinski Jackson",
-          "url": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
+          "id": "5e721ee2aba79511",
+          "title": "Design Research: The Store That Brought Modern Living to American Homes",
+          "url": "https://www.archdaily.com/1190979/design-research-the-store-that-brought-modern-living-to-american-homes",
           "source": "ArchDaily Global",
           "sourceUrl": "https://archdaily.com",
-          "publishedAt": "2026-12-28T12:00:00.000Z",
-          "summary": "The site for this project is on a bluff above a large, clear lake in northern Iowa, a place that has special significance for our clients and their family. Childhood memories of summers spent…",
-          "image": "https://images.adsttc.com/media/images/6b32/6c16/3184/a500/0113/b2a2/newsletter/Highbank_Residence_BCJ_Nic_Lehoux_15.jpg?1798466794"
-        },
-        {
-          "id": "4ed27abb35312baa",
-          "title": "When to Take Down Christmas Decor: Our Expert Guide to Un-Decking the Halls",
-          "url": "https://www.architecturaldigest.com/story/when-to-take-down-christmas-decor",
-          "source": "Architectural Digest",
-          "sourceUrl": "https://architecturaldigest.com",
-          "publishedAt": "2026-12-28T12:00:00.000Z",
-          "summary": "Unsure of when to pack away your winter wonderland? Wrap up yuletide season with this advice on when to take down Christmas decor",
-          "image": "https://media.architecturaldigest.com/photos/676454aba01ee30efbbca9cd/master/pass/Dec20_24.png"
+          "publishedAt": "2026-12-29T09:05:00.000Z",
+          "summary": "Discover the indelible impact of the groundbreaking store that helped to bring mid-century design to America, through the work of such icons as Alvar Aalto, Marcel Breuer, Charles and Ray Eames, Arne…",
+          "image": "https://images.adsttc.com/media/images/6b32/69ed/3184/a500/0113/b275/newsletter/9781837294190.jpg?1798466091"
         }
       ]
     }
